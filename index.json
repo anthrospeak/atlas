@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "d0604115676692359ce2db0f0706a443c5d74990",
+  "generated_from": "20f11270c091949481d90933d704dc8fc00f2543",
   "counties": [
     {
       "county": "maricopa",
@@ -8,10 +8,10 @@
       "fips": "04013",
       "groups": {
         "county": {
-          "cid": "baguqeeratypaorpexwrwdlkzlyamgrh7njclet47rpqb2mgych6fjo3afmha",
-          "schema": "bafkreifbcofb5lhe57bow6yehm3zq6fp7dxvbschrghoncklsam7hryvt4",
-          "tables": "baguqeera2zcvgy2ejt522zmuv74doiud2qzpytbonpcun27wrfrlosom76ba",
-          "published_at": "2026-12-09T05:43:33.000Z"
+          "cid": "baguqeeraqpoknp45ux36cyhj67jbcf36ijrv6fbkw66g53intqp6r4erms2a",
+          "schema": "bafkreifq6dk57blxj6ya65b75nbb2nbptjukdt37cdynznyqakhdig63bi",
+          "tables": "baguqeera5fewrur6sd4fvp5nvhzl3fmq7ugqfh6fhpvcag2mebbtbqznrbmq",
+          "published_at": "2026-12-14T06:02:09.000Z"
         },
         "property_improvement": {
           "cid": "baguqeerapm3y5kstgry7pl35gzig5kxabz54totnxlc2uehqpm2uktz24fyq",
@@ -270,10 +270,10 @@
       "fips": "12057",
       "groups": {
         "county": {
-          "cid": "baguqeerawjoumtbqv6ibsekda5qds4w2qotgk2a3rys2iim4k5k3w7h7rcua",
+          "cid": "baguqeerajabjbtsnha453l6g3tsgurupu5wi56dnti4yycwfbw56uazcfwba",
           "schema": "bafkreifq6dk57blxj6ya65b75nbb2nbptjukdt37cdynznyqakhdig63bi",
-          "tables": "baguqeeragoep5ylqwbxf6upr2evy4uodwfxe2lmx2msgw2f4cm5nkrp6zhma",
-          "published_at": "2026-12-11T11:46:26.000Z"
+          "tables": "baguqeerafxfff4pibo5aqcoktti67awys6tr3t4qk5dr6lhpx4vrfvr6edcq",
+          "published_at": "2026-12-14T06:02:01.000Z"
         },
         "hoa": {
           "cid": "baguqeera2gusg76lanx7loftgb4gbczhxdihfeghvllap7klqfbtrnzvddxq",
@@ -916,7 +916,7 @@
         "county": {
           "cid": "baguqeerantqq2wi3x3sy2rnkuwn7kcpku2cbwkwhfrj43mxdgj5dxgoujowa",
           "schema": "bafkreifq6dk57blxj6ya65b75nbb2nbptjukdt37cdynznyqakhdig63bi",
-          "tables": "baguqeeranqdpbroikns63em5tkazwfurwrxgkvwxbvuirvay63g3oqsa2uxa",
+          "tables": "baguqeera2p5mzn3jw6h6oz26ktuhnydyzt6kq74wq43jqja3zdfda4n6c67q",
           "published_at": "2026-12-11T13:02:08.000Z"
         },
         "hoa": {
