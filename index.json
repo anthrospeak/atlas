@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "cf890e60d95f52045fac789a95b58ef46ac4f4a2",
+  "generated_from": "0f993766c6aa08c07fef70feff8da14594c5ec3a",
   "counties": [
     {
       "county": "maricopa",
@@ -43,6 +43,19 @@
           "schema": "bafkreignhkrlfiddnrre45uwoa2smondcsqny4rk55mk4mnwajwj6o2q24",
           "tables": "baguqeera4nydfx5xehlr3lxlnc6226rfyyhsnwt43trtziabw24gcmquzwba",
           "published_at": "2026-12-08T16:20:34.000Z"
+        }
+      }
+    },
+    {
+      "county": "sacramento",
+      "state": "CA",
+      "fips": "06067",
+      "groups": {
+        "tax": {
+          "cid": "baguqeerawkqwdnt3vdjhzo5spiqrnechd53wwghgamtubhgxv7ivdoxr5lyq",
+          "schema": "bafkreibkkcl65ki5lj2hpacug27vxyu6j6rklop5usgpjuwobshluuq5t4",
+          "tables": "bafkreicsfzqbbdg5mr65hizegwi5mdxrti35lh3hco6ovntlxlkymx5l2e",
+          "published_at": "2026-12-17T22:50:17.000Z"
         }
       }
     },
