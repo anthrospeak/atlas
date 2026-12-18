@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "af26c0dd6f6abd38adeb93ac0ef82de60f153299",
+  "generated_from": "5f37295eac058603196fbdd44752bbd8525f7f0f",
   "counties": [
     {
       "county": "maricopa",
@@ -51,6 +51,12 @@
       "state": "CA",
       "fips": "06067",
       "groups": {
+        "sales_history": {
+          "cid": "baguqeerad6k5du45hh6m7fkm2dvmbfstxpmu44j7jwvtaxeb3uky35yzb6ra",
+          "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
+          "tables": "bafkreidtua35wtp32ssmycu7kitvvxlzxigv3zha55askzobp2pps6avaq",
+          "published_at": "2026-12-18T02:22:23.000Z"
+        },
         "tax": {
           "cid": "baguqeerakwqxgb56aoqdwy4ecaxqbmpdxns5ox3uiqpfuwlbiackn6rcdejq",
           "schema": "bafkreibkkcl65ki5lj2hpacug27vxyu6j6rklop5usgpjuwobshluuq5t4",
