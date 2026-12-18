@@ -4,10 +4,9 @@
   "fips": "12105",
   "groups": {
     "county": {
-      "cid": "baguqeerauyfzpwmtugwq5jlpe6ccnqsxsbmbm4eu2wsnwgldjg334gu5up5q",
-      "schema": "bafkreia6tjziby3upxmidymud5iusd32urrztslgrudkwysc7ydmxoekuq",
-      "tables": "baguqeerao3wth5fqad4pwatwzxu7ejh7a6fik3hz5xupbekowsnk6uqgtjca",
-      "car": "bafybeidr32lpdqnaulh3duarmebhpixz3hudzu64ndnjujqihqnta7y72e"
+      "cid": "baguqeeraq3p4anst2x7bbaek2xnuo377zztoa5yw4zcy7kxcpm6ewgskuesa",
+      "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
+      "tables": "bafkreigxavs2c3ylsgtfeatqoagf25vs2yjsav4z2iceuwqcfzv4lxytr4"
     },
     "mortgage": {
       "cid": "baguqeeraxhwilql2jhxdnt35zvbytals7yqlgxjdlfkauqewxwri4n5aaana",
