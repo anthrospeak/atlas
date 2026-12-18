@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "5f37295eac058603196fbdd44752bbd8525f7f0f",
+  "generated_from": "8606bb4f21f492a7c8ddcef0deb3c6cb17d5ffbf",
   "counties": [
     {
       "county": "maricopa",
@@ -24,6 +24,19 @@
           "schema": "bafkreicyzlp65yrmpe674iijzzpsyzfbo3rluo5ejxhv7yl36x4socq3uy",
           "tables": "baguqeeraicskdx5wdxzeuisarbtuuuausz7xnsljjyvwkqdhzklumpctsd6q",
           "published_at": "2026-12-02T22:58:15.000Z"
+        }
+      }
+    },
+    {
+      "county": "pinal",
+      "state": "AZ",
+      "fips": "04021",
+      "groups": {
+        "county": {
+          "cid": "baguqeerahnu7cixgl6d3fkczivjsrifrjm64wmm5l7rnbvv7fdwbapsgfocq",
+          "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
+          "tables": "bafkreidfqusepd5dgrfdooflxfk2tqa4jkbd4nqc3uiqjst7e2mlbkpt5m",
+          "published_at": "2026-12-18T02:25:43.000Z"
         }
       }
     },
