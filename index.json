@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "9588c47a28e198591621230eae3cadc2c42f23c1",
+  "generated_from": "6839dae96217e81199da9443edc6745e991be755",
   "counties": [
     {
       "county": "maricopa",
@@ -34,15 +34,28 @@
       }
     },
     {
+      "county": "pima",
+      "state": "AZ",
+      "fips": "04019",
+      "groups": {
+        "county": {
+          "cid": "baguqeerahrtoj327yzyfnxtlxzakkxzgn6bluknos4og3jqwj67v56vmjekq",
+          "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
+          "tables": "bafkreibc74yfjw4a3uwj7phzlbrf3hlxhhikn6n5x7tdaxskxsla5j4yym",
+          "published_at": "2026-12-18T02:47:49.000Z"
+        }
+      }
+    },
+    {
       "county": "pinal",
       "state": "AZ",
       "fips": "04021",
       "groups": {
         "county": {
-          "cid": "baguqeeraip7xo4jiio6ygb2dmm6nnstfs3zycew4ttsjijqwl4iaar7po6dq",
+          "cid": "baguqeeravpacl4pckhbe3i55otilbzteslgyq3su7ra3dgeikv7txxcv7sda",
           "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
-          "tables": "bafkreifubejmx7zwqen3dbgh3j7qitdsvotj7sng5g35z6khbg7yqv6sla",
-          "published_at": "2026-12-18T02:34:13.000Z"
+          "tables": "bafkreiehuo3xnhjjlirbi6bsgzaj25u2n6fprvivggctjsvcdmh3hdqa6u",
+          "published_at": "2026-12-18T02:46:23.000Z"
         }
       }
     },
@@ -84,10 +97,10 @@
       "fips": "06067",
       "groups": {
         "county": {
-          "cid": "baguqeerajvdypgfvdyonqdoabguz72n3p7natmobql44atsw5mm72cbe4sfq",
+          "cid": "baguqeeralgjz7ddfeikl2wmhi2ccd6ojvswhcazqhlmeeiburem7vjqdntea",
           "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
-          "tables": "bafkreia6xkd2tu4hmdn2sgzvdkqvqq7u4ijph74wytx7s5epj2meh5axkm",
-          "published_at": "2026-12-18T02:33:14.000Z"
+          "tables": "bafkreiagm4hfktmra5umr4okagqtffvgfh4ts7s4brqbxovdzabl67uga4",
+          "published_at": "2026-12-18T02:48:00.000Z"
         },
         "tax": {
           "cid": "baguqeerakwqxgb56aoqdwy4ecaxqbmpdxns5ox3uiqpfuwlbiackn6rcdejq",
@@ -116,10 +129,10 @@
       "fips": "06073",
       "groups": {
         "county": {
-          "cid": "baguqeeradzzvsdlm4yanl6kw4ubgn5pmd4gbqvp6i3sdjiatph36kreeewwq",
+          "cid": "baguqeeraq7dvdoyzxhmkelshgu57wjhy7uegim45w57pai3m34lnln2kak3a",
           "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
-          "tables": "bafkreiandmrvjgxb2eo6kku2paow7rrwnd2ynv27c23me7c5vmqgkqbgq4",
-          "published_at": "2026-12-18T02:27:09.000Z"
+          "tables": "bafkreif6zrqzjpplgrvnhlphx2ivtpo5ou4rmcryfpefmnhwapgiv3uzxe",
+          "published_at": "2026-12-18T02:46:37.000Z"
         }
       }
     },
@@ -133,6 +146,19 @@
           "schema": "bafkreia6tjziby3upxmidymud5iusd32urrztslgrudkwysc7ydmxoekuq",
           "tables": "baguqeeraceyahyqrne7l2mo4iw5hqdi3lfsenazrewmvjboqhlqjmetfcdoa",
           "published_at": "2026-11-12T20:32:31.000Z"
+        }
+      }
+    },
+    {
+      "county": "el-paso",
+      "state": "CO",
+      "fips": "08041",
+      "groups": {
+        "county": {
+          "cid": "baguqeeraq5xasg3ckhsvtguoteloo3pf4aj5k4jsl5gm6vmskkd37huvvzrq",
+          "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
+          "tables": "bafkreia4omd7ieolo267lwav7pkrnyeqct2thvpfd6sjcaoz6xryqwxbra",
+          "published_at": "2026-12-18T02:47:44.000Z"
         }
       }
     },
@@ -276,10 +302,10 @@
           "published_at": "2026-12-16T22:39:04.000Z"
         },
         "mortgage": {
-          "cid": "baguqeeraegagnzxm266ulkimv7j4a7233lwfqaofldejqqd4sdwdbfxmhhxq",
-          "schema": "bafkreic623gqvsuf2xsktprfntmol4rfj6t242yypqb3e7n4ajj473myge",
-          "tables": "baguqeera32prmakfp6lhrud4xj7rrqi3buatmem277m7wt2rquv7fld6p4lq",
-          "published_at": "2026-12-08T11:25:20.000Z"
+          "cid": "baguqeerajqna7x2smj5s6lziokkom33eznkrgrojxv5y7744erg5wv7rg7pq",
+          "schema": "bafkreigtjbcyrotxgkwtkmndvb5sw34g5xfoc5cputwpxp52prv2dsppxi",
+          "tables": "bafkreiah6e4a6lnp5u4xwb3pzo3b2zy2rmtkh7pnzcfdcxkdimwremuu3m",
+          "published_at": "2026-12-18T02:46:45.000Z"
         },
         "property_improvement": {
           "cid": "baguqeerau2lg5uow4yf6xmr2pqctw5abcifkriuaffrxizu7vktb2opow2qq",
