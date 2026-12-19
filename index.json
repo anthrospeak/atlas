@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "071aba5c54ac2db38ae17c1aef02de3a1934252c",
+  "generated_from": "435aae8aa0898fe95ee7f9559d38050da678b581",
   "counties": [
     {
       "county": "maricopa",
@@ -45,16 +45,16 @@
           "published_at": "2026-12-19T13:45:04.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeracowl6lf7kmjyjccar4tnqyiotpu3jpnhvgf56uxnjxsnbyspup4a",
+          "cid": "baguqeerajxvtq4czxdgdbymahzmdn5icu7w735azhhh7gxabxivmp6beppmq",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreihmu24xe77xn6phl7x5s5fp4mi6wdvkevjyxp2umtohhs5lkyovpm",
-          "published_at": "2026-12-19T07:17:46.000Z"
+          "tables": "bafkreiakim6mojy2gqzdlosgx4t6zustpmepo2fbllauwdxrlccs6r3fk4",
+          "published_at": "2026-12-19T14:24:06.000Z"
         },
         "tax": {
-          "cid": "baguqeerafxdya2hyvb25otgnt5so4kd6ynoxkx5vmad2gcaj5kwovbffjl2a",
+          "cid": "baguqeerabifchi3hfxtjra5soa3urylfa7fwfe4dcxbt23xgxiva5t3k7ava",
           "schema": "bafkreibkkcl65ki5lj2hpacug27vxyu6j6rklop5usgpjuwobshluuq5t4",
-          "tables": "bafkreige3woi2vrkpxzepxbhdtamzxcgideofp37ma5k5dkq3jcqz3aq3i",
-          "published_at": "2026-12-19T07:19:33.000Z"
+          "tables": "bafkreiar3nb7qekky6275pnej7jrtj6pyab4isdtxrvhq235uzkfjgnu6m",
+          "published_at": "2026-12-19T14:25:54.000Z"
         }
       }
     },
@@ -176,10 +176,10 @@
           "published_at": "2026-12-18T13:16:01.000Z"
         },
         "tax": {
-          "cid": "baguqeerayteaymynjszyppgvhcg33dof3c2dksvouztsoz6uv4duk4igbmiq",
+          "cid": "baguqeerab4ooswhzt2yw2mebf7fqdzy26dsxw2t7qqzg5tiv7mkzhq4slvia",
           "schema": "bafkreibkkcl65ki5lj2hpacug27vxyu6j6rklop5usgpjuwobshluuq5t4",
-          "tables": "bafkreiazin6qntxljboa2ufgeatz4fi5xpzbbrih35aj37lce7wnuv2usy",
-          "published_at": "2026-12-18T21:29:12.000Z"
+          "tables": "bafkreia6qohslfmnh3m3koyyshl3ilgrjj4xif3jw2zq6kl6y5yv23rnlm",
+          "published_at": "2026-12-19T14:22:15.000Z"
         }
       }
     },
@@ -201,10 +201,10 @@
           "published_at": "2026-12-19T07:23:49.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeragbnph47gamw2appey4podxfywxndsbkychx2mv5pvtfts3lzbwrq",
+          "cid": "baguqeera27hdox4ir3wmsl6zdufs3fxixiasywrxplvjfcgukszq2eotgkjq",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreiehypwegvgzxrzahevcekgcjm6n4eszqkfmykvimb5tvqhtcbug4q",
-          "published_at": "2026-12-19T07:20:21.000Z"
+          "tables": "bafkreid2um7u46rpfcr5h2arojjve6m5fcln5s4vkxle4cuwppbmhcolnu",
+          "published_at": "2026-12-19T14:23:51.000Z"
         }
       }
     },
@@ -672,10 +672,10 @@
           "published_at": "2026-11-24T21:31:15.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeradyez266vk2j6tcy2p6thyp57s3qdxk5dmpurkpnn5ivcrvjsrc5q",
+          "cid": "baguqeera7ofiws737bfswyjiaynhqwbeimvhpaz3stu3n572rivrnfh2jjwa",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreiew7mkxld2bhlnup5xhbbvhrelwxaony4c6dlwndg2dorly72lyve",
-          "published_at": "2026-12-19T03:22:22.000Z"
+          "tables": "bafkreiel3ksdip5ycegozasu5tlvrhyauty425p6zvm3banr5ev3i7ckca",
+          "published_at": "2026-12-19T14:25:13.000Z"
         },
         "tax": {
           "cid": "baguqeeradnm53erglvrnvmoim2bgotdq7naaweiycnz5ncmle7j7uxddtz4a",
