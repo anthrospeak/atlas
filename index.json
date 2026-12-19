@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "6d30117b4f24d7e8c3cd20e35f9f7fcb1602df44",
+  "generated_from": "38bb230ad56c820d3d747c44868a5bce8b64e3f8",
   "counties": [
     {
       "county": "maricopa",
@@ -51,10 +51,10 @@
           "published_at": "2026-12-18T13:16:45.000Z"
         },
         "tax": {
-          "cid": "baguqeerabub3aivolckduf54igtrjkn76descsl2zo6loewy7xkv5eex7jdq",
+          "cid": "baguqeeraquj7u6loblgwmqv4xschbfoc7c2ty7zeey3ir4aqt3i6elkctlfa",
           "schema": "bafkreibkkcl65ki5lj2hpacug27vxyu6j6rklop5usgpjuwobshluuq5t4",
-          "tables": "bafkreieduxm3voxi24yvzek3bbu3ecoqctqvnprkcqomn4yr3rsii6awk4",
-          "published_at": "2026-12-18T19:22:56.000Z"
+          "tables": "bafkreiccepap2env42z62y5oj7ivxcsn7phicsbav2doeegbcguyxzgurq",
+          "published_at": "2026-12-19T06:24:09.000Z"
         }
       }
     },
@@ -201,10 +201,10 @@
           "published_at": "2026-12-18T18:22:42.000Z"
         },
         "sales_history": {
-          "cid": "baguqeerapvxdouzvjnhga22cv62welatx7mariysftfezxxnq3gie6tdg7qq",
+          "cid": "baguqeera3wjgzr6bvtgirfdk4naqitwx6ofwuaxojl3xfl2lrple55sgzejq",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreibdrxvfrqfjfrli2ubdyzmrmucyeddz6xdnt6l2el7xnquyfq5bzq",
-          "published_at": "2026-12-18T18:09:36.000Z"
+          "tables": "bafkreiean5lzdsdxckv3iyujgbnmqk3kzek5ekbzedopupgbt5pvfp2lw4",
+          "published_at": "2026-12-19T06:19:23.000Z"
         }
       }
     },
@@ -672,16 +672,16 @@
           "published_at": "2026-11-24T21:31:15.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeradyez266vk2j6tcy2p6thyp57s3qdxk5dmpurkpnn5ivcrvjsrc5q",
+          "cid": "baguqeera6e2cehddfndczz45d5edrnjhw63e7647ddjfbv2pcsernsgkcp5a",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreiew7mkxld2bhlnup5xhbbvhrelwxaony4c6dlwndg2dorly72lyve",
-          "published_at": "2026-12-19T03:22:22.000Z"
+          "tables": "bafkreifqnpa5gubxw2dy5yjcxosyq4jmjo7vftkmqx4twbtyvanttygozi",
+          "published_at": "2026-12-19T06:22:42.000Z"
         },
         "tax": {
-          "cid": "baguqeeradnm53erglvrnvmoim2bgotdq7naaweiycnz5ncmle7j7uxddtz4a",
+          "cid": "baguqeera2njydyrqcqjlymrmstt6oracj76y234k5rgmlhy2ro7v46vxouxq",
           "schema": "bafkreibkkcl65ki5lj2hpacug27vxyu6j6rklop5usgpjuwobshluuq5t4",
-          "tables": "bafkreihclhbb3cnlzmv4isqb2lqn7nostrwuyiznzslg2vm7344nqtwebi",
-          "published_at": "2026-12-19T03:22:56.000Z"
+          "tables": "bafkreig7wxpmnvtfuvpbhjeamchx2ivdvehgmz7vis22e2anftloutyrpi",
+          "published_at": "2026-12-19T06:23:41.000Z"
         }
       }
     },
@@ -796,10 +796,10 @@
           "published_at": "2026-12-18T09:15:13.000Z"
         },
         "tax": {
-          "cid": "baguqeerain5u6oifezox426ersisoqbg5l2z2lokpkaxgim3lk64agermsdq",
+          "cid": "baguqeeraurfs4sxlgx7gtvi465efaeghyisplo4ohl3f53qr72ktj2k6msgq",
           "schema": "bafkreibkkcl65ki5lj2hpacug27vxyu6j6rklop5usgpjuwobshluuq5t4",
-          "tables": "bafkreicmvosuzsm6lsx2pwldke2royg2z5j46txummxek5d2isvnrfiygq",
-          "published_at": "2026-12-19T05:16:15.000Z"
+          "tables": "bafkreieufr4adgtetytjuztefoirzwihripipbdyzvkxu4r6po47hv3gpy",
+          "published_at": "2026-12-19T06:20:04.000Z"
         }
       }
     },
@@ -827,10 +827,10 @@
           "published_at": "2026-11-24T21:31:15.000Z"
         },
         "sales_history": {
-          "cid": "baguqeerat6zxl4krcit4wmqg3gqv5axuln7ezbpo4ozreoogqyxrmuvz7ncq",
+          "cid": "baguqeeraapygvletzzu6fgzii3pp26qlk2adfpyci37po3miyesl2v4umgkq",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreidoyjs3hpolia43d6bl374wwcspmamm4leyhk7ezzlfwasy42miam",
-          "published_at": "2026-12-19T05:16:06.000Z"
+          "tables": "bafkreicwuuf6xkjfekli2apyf6bgpf2v4yu4exg2lhwlo32ypk6zypitum",
+          "published_at": "2026-12-19T06:22:03.000Z"
         }
       }
     },
