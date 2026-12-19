@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "713938673d4aa4bf60728261646dc94d0b2b23a8",
+  "generated_from": "85e2388031ef1d11750afecb6b1272930900f536",
   "counties": [
     {
       "county": "maricopa",
@@ -89,10 +89,10 @@
       "fips": "06037",
       "groups": {
         "county": {
-          "cid": "baguqeerauhbjalidflhlyf5ittaprmtjiuumh6kv6v4ocibgs4ngopofgbma",
+          "cid": "baguqeera427u3ysyr74kg7m44ufhczh736jhbzxvlxgaiz4v6ufkok3all7q",
           "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
-          "tables": "bafkreibszulrbr2oqnplal2tkszeuj7jkle63v627xj5qpudqexszimtui",
-          "published_at": "2026-12-19T10:57:57.000Z"
+          "tables": "bafkreibqywna25dlcjo7gaf5gyedlrbupjqwzcvxpx6a5gwgckgfw2hli4",
+          "published_at": "2026-12-19T11:53:31.000Z"
         },
         "property_improvement": {
           "cid": "baguqeera7gi2fn7pyr3qefxfdy2veixv6wvhxkkytzdajqcgzupa7nu5lbgq",
@@ -101,10 +101,10 @@
           "published_at": "2026-12-18T20:20:38.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeratt4if3tnbhte4auq2btvqtvydet46owhxbxh5wpzrdhb5tgryjmq",
+          "cid": "baguqeerajerqqhvqmeq7ptoasdb6xar47ral3yrtuur323ze63pzp6fak4ea",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreibeh3fausbwcmzgt6t5dmfpa6wvo4bx3pn7jh3y7bxjefmnz6nxcm",
-          "published_at": "2026-12-19T11:27:55.000Z"
+          "tables": "bafkreihmxlz4esfxmc2ya64edhasulqiy3cjcbhc3vi36o7a62p23lxlbi",
+          "published_at": "2026-12-19T06:30:38.000Z"
         }
       }
     },
@@ -392,10 +392,10 @@
           "published_at": "2026-12-16T22:39:04.000Z"
         },
         "mortgage": {
-          "cid": "baguqeerazhiz6l2rss7strcaoyupkmipia26ake6v66ua5ziofpbyx6byg7a",
+          "cid": "baguqeeraduyj5sorvx6si3mn4ft4w3xfxbispcralimdvn5h7m3llxvh7kpq",
           "schema": "bafkreigtjbcyrotxgkwtkmndvb5sw34g5xfoc5cputwpxp52prv2dsppxi",
-          "tables": "bafkreihxlpnrzprb4ujxl6akjlhf5ackim3ytyybhgx2kqympzrrvvtmnq",
-          "published_at": "2026-12-19T07:15:17.000Z"
+          "tables": "bafkreidendz4vdtuxalgy4imv6sytgepkcym4skq7knhb5hrsinyy6kjzm",
+          "published_at": "2026-12-19T11:54:27.000Z"
         },
         "property_improvement": {
           "cid": "baguqeerau2lg5uow4yf6xmr2pqctw5abcifkriuaffrxizu7vktb2opow2qq",
