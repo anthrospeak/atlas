@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "fc57692c9c0408d1ca439659ec8e8c88902f74f7",
+  "generated_from": "8ae105de19f054a97eb9c4ff9130c467c433f786",
   "counties": [
     {
       "county": "maricopa",
@@ -95,16 +95,16 @@
           "published_at": "2026-12-19T21:57:18.000Z"
         },
         "property_improvement": {
-          "cid": "baguqeera7gi2fn7pyr3qefxfdy2veixv6wvhxkkytzdajqcgzupa7nu5lbgq",
+          "cid": "baguqeeraaf6xddegknifndmy7w2bmornwgqfx6mcsv6roxmriuu7zsq5l4ea",
           "schema": "bafkreievqlax2mtdyeqqyxmgm3zllj6w7oxshfpoenxjvyhr5ujo2fytwa",
-          "tables": "bafkreicvtjtezgjd2iofxanb3bnfyo33timtgngq7q6egau4j7ylgvzc7m",
-          "published_at": "2026-12-18T20:20:38.000Z"
+          "tables": "bafkreiafobabq7esnxprnwvfrw2kc6cku27oan2jtkuph57c5uwxosfi2y",
+          "published_at": "2026-12-19T22:40:35.000Z"
         },
         "sales_history": {
-          "cid": "baguqeerajerqqhvqmeq7ptoasdb6xar47ral3yrtuur323ze63pzp6fak4ea",
+          "cid": "baguqeerajrmm25sgtnkluuc347ssj5mel3sshkxiuu6kaodlqdx2evs2deyq",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreihmxlz4esfxmc2ya64edhasulqiy3cjcbhc3vi36o7a62p23lxlbi",
-          "published_at": "2026-12-19T06:30:38.000Z"
+          "tables": "bafkreicx7rg4j4hn62opd4n4oxklszj26szf4n6gamdhzy57zu5yda62gi",
+          "published_at": "2026-12-19T22:39:42.000Z"
         }
       }
     },
@@ -195,10 +195,10 @@
           "published_at": "2026-12-19T20:56:36.000Z"
         },
         "property_improvement": {
-          "cid": "baguqeera3xlj7fx55jw2gvtrbaabuinazjskva5i7jkoqze3zqneogi3j2qa",
+          "cid": "baguqeeraxx7suhxkqut4ejqbbgiaemztutf427md7zrp6mvdmvhwkhairoka",
           "schema": "bafkreievqlax2mtdyeqqyxmgm3zllj6w7oxshfpoenxjvyhr5ujo2fytwa",
-          "tables": "bafkreiccwf3j6vgqaobbeftymz76uh6kpnguvhgkldkf7d5hryxt6zpcki",
-          "published_at": "2026-12-19T21:33:11.000Z"
+          "tables": "bafkreiggypeh3aqh4wb4xuqp6askyapz73gaamaydbvdqihf6rvbfhpsgu",
+          "published_at": "2026-12-19T22:39:04.000Z"
         },
         "sales_history": {
           "cid": "baguqeeragbnph47gamw2appey4podxfywxndsbkychx2mv5pvtfts3lzbwrq",
