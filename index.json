@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "9dd9e5f990ea0a126a64b42afbb23b665c4a1630",
+  "generated_from": "39acef2707946a0b9d23d72e7dc2b7ad26c8fca6",
   "counties": [
     {
       "county": "maricopa",
@@ -544,10 +544,10 @@
           "published_at": "2026-11-12T20:34:39.000Z"
         },
         "sales_history": {
-          "cid": "baguqeera4g6zsu6wyfj3czgeinkq7s5scocpdi23uwnxqqzmtyqpbtepwq3q",
+          "cid": "baguqeeralnjdgplhxzvleipybrin6dgj4n2zcs6sddxokmtzzt2d2lmrareq",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreidhjkxploedbkpisaukac6ssacyrr6chfgelx4g4boyvugjjytbiq",
-          "published_at": "2026-12-18T21:08:43.000Z"
+          "tables": "bafkreihuaeuhlzuabmppzib7awl3etswkojiuxanizozgnjtnz53xw666e",
+          "published_at": "2026-12-19T00:04:04.000Z"
         },
         "tax": {
           "cid": "baguqeeramni666i27dbsjrordgvzucjtg6k4apou2brbz65wiyjh2zeqwlrq",
@@ -759,16 +759,16 @@
           "published_at": "2026-12-18T14:32:45.000Z"
         },
         "sales_history": {
-          "cid": "baguqeerawsaq6eunrfjgibmia4lrokxb76kxuci3fpf6r3stbvjrsxsbb4eq",
+          "cid": "baguqeeraknhbeoblegjglsruhmoup5aod24iyvol2stohm2qlubxyaywayia",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreidsj47ij2dksvdi5ocv2cdbvqsr67agcdm4coiuplwqvipyoylwau",
-          "published_at": "2026-12-18T23:03:54.000Z"
+          "tables": "bafkreihxvvojjtk5avye7224kmavpe7qhusujhs7zslhkxcuoitknbar2e",
+          "published_at": "2026-12-19T00:04:22.000Z"
         },
         "tax": {
-          "cid": "baguqeeraj4drjw362oqrcbvhytsijjwdd2hzsfox6zswhmo2iel4qqyolp4a",
+          "cid": "baguqeerazniyzzmsjbjzktzcs6sepvedqvkqnxakqsreu7gxqhvxr37lca7a",
           "schema": "bafkreibkkcl65ki5lj2hpacug27vxyu6j6rklop5usgpjuwobshluuq5t4",
-          "tables": "bafkreibybdjfvckd7qwskq3ukvegl73dajuiyadlrrs6rfz36dot76adom",
-          "published_at": "2026-12-18T23:05:18.000Z"
+          "tables": "bafkreick57aepukhk4hdkbgnwee6zodmezqqpt75pxyiimrbenis3pkdby",
+          "published_at": "2026-12-19T00:04:16.000Z"
         }
       }
     },
