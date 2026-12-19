@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "21b94b56a0a0e62757420ad21905b5e012691960",
+  "generated_from": "b8efa64407cc3b088cbeababb2c9f240b3b58be3",
   "counties": [
     {
       "county": "maricopa",
@@ -544,16 +544,16 @@
           "published_at": "2026-11-12T20:34:39.000Z"
         },
         "sales_history": {
-          "cid": "baguqeera4g6zsu6wyfj3czgeinkq7s5scocpdi23uwnxqqzmtyqpbtepwq3q",
+          "cid": "baguqeerar3b7l56mgtiewd5fgwvdjiwvqz52nthozlh6wkltd5kyutuowbsa",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreidhjkxploedbkpisaukac6ssacyrr6chfgelx4g4boyvugjjytbiq",
-          "published_at": "2026-12-18T21:08:43.000Z"
+          "tables": "bafkreidx7tjspyf3fzdapy2pnqmawrpzf4e4mma2mengcsk2cokcgtmlwa",
+          "published_at": "2026-12-19T03:12:02.000Z"
         },
         "tax": {
-          "cid": "baguqeeramni666i27dbsjrordgvzucjtg6k4apou2brbz65wiyjh2zeqwlrq",
+          "cid": "baguqeera2cgdus3usrifbzmiwd37liwwlg4bszec4wzfhgrg4l7fijfzbrua",
           "schema": "bafkreibkkcl65ki5lj2hpacug27vxyu6j6rklop5usgpjuwobshluuq5t4",
-          "tables": "bafkreidk2ac7mkzsn6ogrla2yd5amkqvdg6jgee52hv7y2pvxnnaamfg3i",
-          "published_at": "2026-12-18T21:19:11.000Z"
+          "tables": "bafkreibd5cueiwf2thkujenvi4wdqszyrtaxgzxgtrcolxhx5df5ucaiji",
+          "published_at": "2026-12-19T03:12:35.000Z"
         }
       }
     },
@@ -759,10 +759,10 @@
           "published_at": "2026-12-18T14:32:45.000Z"
         },
         "sales_history": {
-          "cid": "baguqeerakvqk6jh7fepuraevj6kbwrcz2c64rvogi6h4svyo4g2mjs6d4vkq",
+          "cid": "baguqeerabokinbpkvemop2fc4o5axazd5i6jygxilehp33kltdren6cujora",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreigpumb2qwcuy43dwzbv2j2fiirsyp6eouetsvwbbxzzj6go7awbbi",
-          "published_at": "2026-12-19T01:05:31.000Z"
+          "tables": "bafkreihhhglpi75udfsyvi7kzyhg7jwv7a6vjivw3w64ds6iujnsob2gca",
+          "published_at": "2026-12-19T03:11:20.000Z"
         },
         "tax": {
           "cid": "baguqeerazfj4pcglmf4djnlg6unkrw63k4srxzk52xmtqiu4flrd2co6ss6a",
