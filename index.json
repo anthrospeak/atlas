@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "7c0efd32406459352d9e621969c25c0ff7aeb4e1",
+  "generated_from": "46ef0a6e6f7ab38cd685f48f602ef3bac7dd4dde",
   "counties": [
     {
       "county": "maricopa",
@@ -95,16 +95,16 @@
           "published_at": "2026-12-19T13:54:11.000Z"
         },
         "property_improvement": {
-          "cid": "baguqeera7gi2fn7pyr3qefxfdy2veixv6wvhxkkytzdajqcgzupa7nu5lbgq",
+          "cid": "baguqeerafz6sk6war4ycjqktfe4ti3ps43wd7kxrvklm7h7vstitk6ivfhka",
           "schema": "bafkreievqlax2mtdyeqqyxmgm3zllj6w7oxshfpoenxjvyhr5ujo2fytwa",
-          "tables": "bafkreicvtjtezgjd2iofxanb3bnfyo33timtgngq7q6egau4j7ylgvzc7m",
-          "published_at": "2026-12-18T20:20:38.000Z"
+          "tables": "bafkreid2lhviut7ssfpujrzlr4g2waw47w6ll6ewrejgvy6wjjjcxlu2zi",
+          "published_at": "2026-12-19T14:39:32.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeraacyrwqf3arpwtm4kvqndhfihz3tum3wk5bpm6fg72s2r3qrei6oq",
+          "cid": "baguqeerajerqqhvqmeq7ptoasdb6xar47ral3yrtuur323ze63pzp6fak4ea",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreiho7paaa75gyoyrej3wvjxi4qt2yugdjoec62xzueotux4vy7lz3e",
-          "published_at": "2026-12-19T14:33:28.000Z"
+          "tables": "bafkreihmxlz4esfxmc2ya64edhasulqiy3cjcbhc3vi36o7a62p23lxlbi",
+          "published_at": "2026-12-19T06:30:38.000Z"
         }
       }
     },
@@ -233,10 +233,10 @@
           "published_at": "2026-12-18T21:23:26.000Z"
         },
         "property_improvement": {
-          "cid": "baguqeeraakoce6skbwhpqvct42bdbvtlghpcmigx2klyi6sc2e57h3qsk6aq",
+          "cid": "baguqeeravnnhg3lebtnnrtttbe6pg6sopwohuzsb435bcjkqoj5z73e46eaq",
           "schema": "bafkreievqlax2mtdyeqqyxmgm3zllj6w7oxshfpoenxjvyhr5ujo2fytwa",
-          "tables": "bafkreigtveutonxxlb3ktslkg7h5xsiuchbk4ohc5kmifnryn7yksmgsne",
-          "published_at": "2026-12-19T13:36:34.000Z"
+          "tables": "bafkreie63yfjjw7xr3y37scbkgncqynn7zrnpvkyirtpcxnnzje72cidua",
+          "published_at": "2026-12-19T14:43:27.000Z"
         },
         "sales_history": {
           "cid": "baguqeerapzejn7pyo3msr6mjo55eeiepygqmj5lhtnetahjre2a3k7v4micq",
