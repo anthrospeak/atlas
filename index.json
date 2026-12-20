@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "ec533d9be911bf514a6d7c705046a515acfc502f",
+  "generated_from": "52f64227f35e629f1ee7d825983e5a823c9439d9",
   "counties": [
     {
       "county": "maricopa",
@@ -126,16 +126,16 @@
           "published_at": "2026-12-20T10:22:49.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeraldtxqcvlptjeg3ldxejflwrpcri7mzy75fewfdprm5tj5y4b5ejq",
+          "cid": "baguqeeraxddfwpmldwopmzq77tcj7wiousbjf5husdky2on6jzdhustqhrsq",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreialfi5ksa66q7aymgcsu24drjyinopkzgkgktzvu2sshb52ffthgm",
-          "published_at": "2026-12-18T07:22:16.000Z"
+          "tables": "bafkreianpvawkhlrevlcijtwhvwxmpv3sjq5d4aqgqzwzg6f2qcy3dciui",
+          "published_at": "2026-12-20T12:13:46.000Z"
         },
         "tax": {
-          "cid": "baguqeera5he3ozatqzgnxqwwmpx5ngepipodfyprloq5bhrgdlta6b4ph5uq",
+          "cid": "baguqeerax2xhhh4hw3mftuw53zprwh4z3xmbtkgui7rxg35odspz4rdxzstq",
           "schema": "bafkreibkkcl65ki5lj2hpacug27vxyu6j6rklop5usgpjuwobshluuq5t4",
-          "tables": "bafkreigvbcn2sqcfhrrdqt7y54vud5tdpkrbrtmztboucm4bjan7ndnh5e",
-          "published_at": "2026-12-20T09:06:52.000Z"
+          "tables": "bafkreigeepsdlvrxenypc4veidfg27nbr3xx75kvroirwhpo6wz4fwedzm",
+          "published_at": "2026-12-20T12:13:23.000Z"
         }
       }
     },
@@ -526,10 +526,10 @@
       "fips": "12069",
       "groups": {
         "county": {
-          "cid": "baguqeeravpgewzd2j4xxjzvdpy2r2asbnzzoljoimh26oi6cmpl3esufjfia",
+          "cid": "baguqeera5qpsvrurjnmw6hqpu463tdlgnh4xt26vfp7gc6ndhd7ctjwf54xa",
           "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
-          "tables": "bafkreigif7plssovcbkdr3l6n2jdapi32la6mz5uh755b6bxtemtgdennu",
-          "published_at": "2026-12-20T05:58:26.000Z"
+          "tables": "bafkreigwf476zxyz25k2c6w74dfrohotbehkzgaq4qbgaqukmxo46acnt4",
+          "published_at": "2026-12-20T12:15:13.000Z"
         },
         "mortgage": {
           "cid": "baguqeeracoh27twxr4b3ilk3hzwmqr4glu64rkw23erjwmarfcygsf573kra",
