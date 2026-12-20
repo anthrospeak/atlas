@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "4be67cac10b371ebce40fc67b3a94285430d421f",
+  "generated_from": "b10648b788bb150265b513be7fe35d75a7bdb978",
   "counties": [
     {
       "county": "maricopa",
@@ -39,16 +39,16 @@
       "fips": "04019",
       "groups": {
         "county": {
-          "cid": "baguqeera54upnrtadpddvqvphn6l334axq3ru5ktc3sd4bukdmsi7sftmifa",
+          "cid": "baguqeeraaazaef5trln7oo4iiesvfl4pavn6benz54hzxyn5wvoghovhcxha",
           "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
-          "tables": "bafkreiglia4t5gxal5fsc7urct6xjf3chixhlfpzul4aqqfvskg2vm2nzq",
-          "published_at": "2026-12-20T01:17:12.000Z"
+          "tables": "bafkreia7xjjj6uhmeobmqdsuzvzj454klqyzzltpxixpk3nzh3ofystvtq",
+          "published_at": "2026-12-20T00:02:42.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeracowl6lf7kmjyjccar4tnqyiotpu3jpnhvgf56uxnjxsnbyspup4a",
+          "cid": "baguqeeraruj4xpl54fjkzte7mkqs46saqck4wlhlhtnwsre66uoewjswhkja",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreihmu24xe77xn6phl7x5s5fp4mi6wdvkevjyxp2umtohhs5lkyovpm",
-          "published_at": "2026-12-19T07:17:46.000Z"
+          "tables": "bafkreial737jib77mh44s4tlfqclehekq5k5qx7kwgmg3gz6srsnwnyu3m",
+          "published_at": "2026-12-20T01:32:16.000Z"
         },
         "tax": {
           "cid": "baguqeerafxdya2hyvb25otgnt5so4kd6ynoxkx5vmad2gcaj5kwovbffjl2a",
@@ -809,10 +809,10 @@
       "fips": "12105",
       "groups": {
         "county": {
-          "cid": "baguqeeraqqow6rm36xcqpbz36dtkmr7r3i2o2ytu35yqlvypdzyxrttgr3vq",
+          "cid": "baguqeeraqttywfkzmigvi6qtnb2ggxg26aoxwwicco6kvelerl6n272p52aa",
           "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
-          "tables": "bafkreibp7qu4lk7crvybyxabe37uthzyejo6v3s4omkfg5t33xudgv3a5a",
-          "published_at": "2026-12-19T23:37:06.000Z"
+          "tables": "bafkreieoywm465jp7v4acakbnpnif57ylflytv72n4bp4e3aygkr3ifyiy",
+          "published_at": "2026-12-20T01:36:09.000Z"
         },
         "mortgage": {
           "cid": "baguqeeraelqlcbo7nnroapdvj5ffxdqxzmtlp63mtkbo72r42jmjw5y4o7mq",
