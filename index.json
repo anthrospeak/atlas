@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "beae78d4672a4b282e4e51715b96e7da52497366",
+  "generated_from": "c935261531f3be0965ad6b42fa76679791f411ec",
   "counties": [
     {
       "county": "maricopa",
@@ -201,10 +201,10 @@
           "published_at": "2026-12-20T02:39:10.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeraj5liikr64ydmklwofjm5wusbybkwh3dpxg3jqhhx5zmyatxenvca",
+          "cid": "baguqeerax6liksxh3f5cs63trsvblzqk3u52dvnmuehxlcto7rwyqrbt7vhq",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreieirg372o32eykon6a2qnsrje5sm7uy2e77bbnh2vsrt4wuifycme",
-          "published_at": "2026-12-20T04:23:03.000Z"
+          "tables": "bafkreidkrmmatacnek3dr5ihgrwgm2bquh44ucpgmcser565f7dw7hhram",
+          "published_at": "2026-12-20T05:25:58.000Z"
         }
       }
     },
@@ -544,16 +544,16 @@
           "published_at": "2026-11-12T20:34:39.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeraoagn5ulezgothhdkaizwye7ja42u53mx725ohckyha7otljmc6uq",
+          "cid": "baguqeerarfvpwhwvsp6qzvew5liymrfpvw6tcblgdwcavwm5f3wpletcn2vq",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreig4ts7cit6wjebsug4yfs5vvadcbreetmovdmubudzqxbzl5akqgi",
-          "published_at": "2026-12-20T04:23:27.000Z"
+          "tables": "bafkreiadhmt5e6dfbjsus32zm3ak466kxnyw7z5pcrfenyxvd77m273ccu",
+          "published_at": "2026-12-20T05:26:15.000Z"
         },
         "tax": {
-          "cid": "baguqeeraigimnulr46ndgnj6n55gwshzukvyiihpfaarzmkcq5dcm5cdkmnq",
+          "cid": "baguqeera2am5scp5yibn7k6ngrdpojpsx6s2shvvsivv4hpwtxq4e5tpzluq",
           "schema": "bafkreibkkcl65ki5lj2hpacug27vxyu6j6rklop5usgpjuwobshluuq5t4",
-          "tables": "bafkreigd4qnrkxwlkbutg5jlrhoiud2tcmblym4rcynr3bqssecs4422te",
-          "published_at": "2026-12-20T04:22:20.000Z"
+          "tables": "bafkreihilqsrbjb4sivafjy53wrcuaixvz6aa62hi255xu7ke7pbfl2uwi",
+          "published_at": "2026-12-20T05:24:21.000Z"
         }
       }
     },
