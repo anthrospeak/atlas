@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "f0b23966953d47144d7250ec1eb707d0f13cfbc2",
+  "generated_from": "2576ae6d018331099ae6d7d08b569745333de396",
   "counties": [
     {
       "county": "maricopa",
@@ -114,10 +114,10 @@
       "fips": "06065",
       "groups": {
         "county": {
-          "cid": "baguqeera4soixhna7wx2t5q67wgrfybjqtqbnxbv6mdaknoy3wmpwkid5keq",
+          "cid": "baguqeerahicjibvvifmjmjpgumzr6rz2yxmghp6lzrwgoixugapkfni4zhua",
           "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
-          "tables": "bafkreifnbzxbhfdvaop5v7fpoxhtbixha6rr2kjsi46z7x23dvqwt6iwki",
-          "published_at": "2026-12-21T09:46:24.000Z"
+          "tables": "bafkreifoy6a35w3z3vgwajm47zjxwjruwnrzk3spdxbwkgvqq3nbwvc62e",
+          "published_at": "2026-12-21T10:51:04.000Z"
         },
         "property_improvement": {
           "cid": "baguqeeragte5l3mqk4pljeomz3svbz766orbhhlf3qvsbc6oius7b452itoa",
@@ -126,16 +126,16 @@
           "published_at": "2026-12-20T10:22:49.000Z"
         },
         "sales_history": {
-          "cid": "baguqeerajemczseqocszfqcdj2tczntubhwkqagw3g6ptqcvnhjsb5zwnreq",
+          "cid": "baguqeeraldtxqcvlptjeg3ldxejflwrpcri7mzy75fewfdprm5tj5y4b5ejq",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreihephoqdt2rtxfa4ivp4rjbxnj73e5c2be7wrqoz5kz3cavn2eita",
-          "published_at": "2026-12-21T10:27:19.000Z"
+          "tables": "bafkreialfi5ksa66q7aymgcsu24drjyinopkzgkgktzvu2sshb52ffthgm",
+          "published_at": "2026-12-18T07:22:16.000Z"
         },
         "tax": {
-          "cid": "baguqeera5i2lyc7p3xnizt4bivyscm4cxi2el4ha3fwant2e7ar7zrnsenla",
+          "cid": "baguqeera5he3ozatqzgnxqwwmpx5ngepipodfyprloq5bhrgdlta6b4ph5uq",
           "schema": "bafkreibkkcl65ki5lj2hpacug27vxyu6j6rklop5usgpjuwobshluuq5t4",
-          "tables": "bafkreibmadds7edf3pjcwxkm4jfr25eauiu7bqd2axqro77syxpvaq355i",
-          "published_at": "2026-12-21T10:29:35.000Z"
+          "tables": "bafkreigvbcn2sqcfhrrdqt7y54vud5tdpkrbrtmztboucm4bjan7ndnh5e",
+          "published_at": "2026-12-20T09:06:52.000Z"
         }
       }
     },
@@ -227,10 +227,10 @@
       "fips": "08041",
       "groups": {
         "county": {
-          "cid": "baguqeerata4aarehe2mxy62iaoxjt3qbrht5yu2c2isylrqh3rfkvviyf6ra",
+          "cid": "baguqeerabta5qzujofcz4kobzp462tfnjoo52bnzxza7hglxl3uo2zenk2wq",
           "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
-          "tables": "bafkreihx3fgk3rqkfe3gopelcpzbjfidu4spkzfmmswk7zaiw2popg5u7m",
-          "published_at": "2026-12-21T09:35:37.000Z"
+          "tables": "bafkreibyvcl4m7huhy4bzsufhmqo4q5zrdgcxkjjryrgpqqan7qfymdtre",
+          "published_at": "2026-12-21T10:50:47.000Z"
         },
         "property_improvement": {
           "cid": "baguqeeraw4arz3dhxigob25uwfefggwt3q5cxzpvfsxl6ol3l3yr2wk3ha4q",
@@ -239,16 +239,16 @@
           "published_at": "2026-12-21T08:57:44.000Z"
         },
         "sales_history": {
-          "cid": "baguqeerahidkalfmpvom3n66pz7cy2wr6p2gqlcxfladfra5242jtstfvirq",
+          "cid": "baguqeeramwnho5btbrytj5bk4cr2iabuzopsloxmqii4iv64a3zctxhanohq",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreifuf74dig26se7mr5jwifah4dpafpvcrozdtf2l47g7hvudc7fwnm",
-          "published_at": "2026-12-21T10:22:11.000Z"
+          "tables": "bafkreicldsoyreokmmuhicdl4y5dlkqj43vgv7pfb2sdsmvi4pwteenzxq",
+          "published_at": "2026-12-21T09:18:09.000Z"
         },
         "tax": {
-          "cid": "baguqeeracpzaqnzyyac3qmnpne7mjhyfpr76zxc5z5zsip2g3e23adiwir7a",
+          "cid": "baguqeeraxktzhguddpmkgwevmhbkxsyacbvxkcyi6uoqpzvi2hm3pwveof2q",
           "schema": "bafkreibkkcl65ki5lj2hpacug27vxyu6j6rklop5usgpjuwobshluuq5t4",
-          "tables": "bafkreida43sa4rutmajxeokrtgyzvvvsr7o7sgjqphjavinlsxxaryfvlq",
-          "published_at": "2026-12-21T10:20:35.000Z"
+          "tables": "bafkreifraxjdaxidshqjcjazxgfo7c7jrmjpoiscqf6om7rswy6kmltlna",
+          "published_at": "2026-12-21T09:14:59.000Z"
         }
       }
     },
