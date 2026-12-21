@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "2c3b6b9f8f388e766169206431ed8748e7b1c60e",
+  "generated_from": "2241d6bdf40cca4e2b44aaba46f26161b0bf1491",
   "counties": [
     {
       "county": "maricopa",
@@ -126,10 +126,10 @@
           "published_at": "2026-12-20T10:22:49.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeraldtxqcvlptjeg3ldxejflwrpcri7mzy75fewfdprm5tj5y4b5ejq",
+          "cid": "baguqeerai2nh5qbmumtpistqdzx2yc2335u226kgrjzoecqn3p3s4lo6typa",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreialfi5ksa66q7aymgcsu24drjyinopkzgkgktzvu2sshb52ffthgm",
-          "published_at": "2026-12-18T07:22:16.000Z"
+          "tables": "bafkreiaxxgrpqgzmlisb4kt2cg3457vtl72i436wf4rlk4m2xfmsrnsb3u",
+          "published_at": "2026-12-21T04:24:49.000Z"
         },
         "tax": {
           "cid": "baguqeerak6utuzdhhtn3663ecwo56kaiugftxe4wmbglzpjz2fe2tcxwvuwq",
@@ -986,10 +986,10 @@
           "published_at": "2026-12-16T22:39:14.000Z"
         },
         "mortgage": {
-          "cid": "baguqeerauaa6uzh7qoopb46xeejqpo3pbplfzmkymvxo4okrxsgtkqjhfkbq",
+          "cid": "baguqeeraq6nedyfy5dr5jvv4yktvuqpqfcpcr3rjl3kruzziztgv43saftuq",
           "schema": "bafkreigtjbcyrotxgkwtkmndvb5sw34g5xfoc5cputwpxp52prv2dsppxi",
-          "tables": "bafkreielvhnbcqhkoohzj5nnicbbfoaeaywg3cgsgnueezuim4cu6xv6ha",
-          "published_at": "2026-12-21T03:28:04.000Z"
+          "tables": "bafkreibcpi2ohryb5u3xignqabck423irkwfwswv5j53y7lsr6chslohzy",
+          "published_at": "2026-12-21T04:26:05.000Z"
         },
         "property_improvement": {
           "cid": "baguqeerafxintzv7tvku6fm5mvru2zqqt6kbhtynhbc2sagqp43355izgzxq",
