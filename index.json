@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "625383c890fbc90bfe5609ec456a0c6c93d00f3e",
+  "generated_from": "a57259584493f8c0e18906af099e6ec818ec4699",
   "counties": [
     {
       "county": "maricopa",
@@ -660,10 +660,10 @@
       "fips": "12095",
       "groups": {
         "county": {
-          "cid": "baguqeerazervqqfomxgbgqyrk5fw7ptkablrgtzf3dw7esjbatsmwiqbulxq",
+          "cid": "baguqeeracwyvkoi7dxf6noqb6ibq3k6kdxutol44jteffxjl7xoswf6t2ojq",
           "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
-          "tables": "bafkreicts36jgttdoepytj26h2rhqhzwos2i5c45vy35fxotjlsu7xcj7m",
-          "published_at": "2026-12-20T13:05:34.000Z"
+          "tables": "bafkreiezmx2bt74wzqmzqmfzfmb5iwwftx2v734qi54rpkj7yovejvqste",
+          "published_at": "2026-12-21T02:05:09.000Z"
         },
         "property_improvement": {
           "cid": "baguqeera7cztdwlyvz3eztn2zotm26ce2x5qefdg27h44n7juuwwbohxetqq",
