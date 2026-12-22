@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "95fa9af2a96d01aa7dfc1255710c1653e4be64d2",
+  "generated_from": "292e7e5048a1c9a15b6ece2dcdba973bb74d7f7f",
   "counties": [
     {
       "county": "maricopa",
@@ -132,10 +132,10 @@
           "published_at": "2026-12-20T10:22:49.000Z"
         },
         "sales_history": {
-          "cid": "baguqeerabykgnabsqgll5ad352fdv5pxl2e257dk7cqgjxjm5o3iyzbrnxxq",
+          "cid": "baguqeerafkttp4ipvrxizupzruiq7yilrrczgm5kftakevjghsr5pvhbps6a",
           "schema": "bafkreifg43a3kn56c2j6zhkccxdqctizrcrrh4hkfjgiiekfbsg3boznie",
-          "tables": "bafkreibnze7llfxtznhnkslggzhxblzn25o3ukgo7afxuw4w3dcd2x36cm",
-          "published_at": "2026-12-22T13:33:32.000Z"
+          "tables": "bafkreihg5jnry4xkupp3j2yv6dvkalw2ckepl63l6tzaltanyhgqz6t4mm",
+          "published_at": "2026-12-22T14:38:04.000Z"
         },
         "tax": {
           "cid": "baguqeera3c4gicl24y6eri3mjczqnxpykla5t25uxswzt7fhtult6cnhihda",
