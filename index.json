@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "0beaeb0baedc6dc4fd2caae1ef11262a6ed8f170",
+  "generated_from": "682d7a40a646770ead7f29a237fd10235e607dae",
   "counties": [
     {
       "county": "maricopa",
@@ -544,10 +544,10 @@
       "fips": "12069",
       "groups": {
         "county": {
-          "cid": "baguqeeratjcqidca7yzllhnbsed3xymz6nrb6bcz5bn447rinoddzqhozrpq",
+          "cid": "baguqeeragbqbgwgu34xwbqv6mzcparsbgi62f7cpwymczxgg274us3gndgnq",
           "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
-          "tables": "bafkreiehxaxdac2hhtvhqgveysk6ry2d6k3dtsa23ywsa6vf3oqh4he5qm",
-          "published_at": "2026-12-22T09:13:00.000Z"
+          "tables": "bafkreic3kfuxxi7kqhj7lq45c67ah32zsiamjyr2xvafgixirm2qj6h4nm",
+          "published_at": "2026-12-22T11:14:58.000Z"
         },
         "mortgage": {
           "cid": "baguqeeraj2ck3x4ouozdqc2qdmdkuzjde37bbpzthvsfcaicxcuajnvqk6fa",
