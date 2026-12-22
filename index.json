@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "c64b609a17936cd2795e32f81954629346535259",
+  "generated_from": "d37228919006feaf757059805da677b8dfafb40a",
   "counties": [
     {
       "county": "maricopa",
@@ -1014,6 +1014,19 @@
           "schema": "bafkreignhkrlfiddnrre45uwoa2smondcsqny4rk55mk4mnwajwj6o2q24",
           "tables": "baguqeerackpyqbhiku2silqxyqzuqiabdj5ehvcoxnblpwvdjioz7iv576ca",
           "published_at": "2026-12-04T14:57:48.000Z"
+        }
+      }
+    },
+    {
+      "county": "dekalb",
+      "state": "GA",
+      "fips": "13089",
+      "groups": {
+        "property_improvement": {
+          "cid": "baguqeerahgpebfkqcqf6rjwmey36ej4pqrvwtnrwzpshd7w4qr3ffshfsu6a",
+          "schema": "bafkreieo6k3tgrvceuvrvhsuwg4gkzznoah6ljtwreek3fs6srfy4tm7w4",
+          "tables": "bafkreiajcx6r6ahvfjk7ee7cxk7o67kpn72lczsb43tnbka3rytm3iruky",
+          "published_at": "2026-12-22T22:22:13.000Z"
         }
       }
     },
