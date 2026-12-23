@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "3cb7133fc8c13d1c1fc5e3ef06beb836b7af85ce",
+  "generated_from": "a7a4c700b20f93918394709faf18f9cb56337ada",
   "counties": [
     {
       "county": "maricopa",
@@ -76,10 +76,10 @@
           "published_at": "2026-12-23T01:49:48.000Z"
         },
         "tax": {
-          "cid": "baguqeeradyz7am665x4qpxybb55r7hcsvtyamwmdiu75goujlgs5twkjjq7q",
+          "cid": "baguqeerabvihe5sba7jyu2c4h5tkl47u6lo3tkso4ikka6m6nneyziij6qra",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreifgexq4je7c3p6a34cr4chjr5nvewm34om3f4ndufuf4cuuhxcyxy",
-          "published_at": "2026-12-22T23:52:06.000Z"
+          "tables": "bafkreihq6efgltn7eouy7gnje4etkylj3rcticudekyydlub4pbwwfckyi",
+          "published_at": "2026-12-23T02:01:20.000Z"
         }
       }
     },
@@ -186,6 +186,12 @@
           "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
           "tables": "bafkreibyyfqf7vure7skkht6kdqhjskds7xn56o2pia7kn6yjy425xneym",
           "published_at": "2026-12-23T00:20:42.000Z"
+        },
+        "property_improvement": {
+          "cid": "baguqeeramjagbhxvshfp2iefkqtfrnyqooq35f7rtiwvviwpbl7ivczuemma",
+          "schema": "bafkreieo6k3tgrvceuvrvhsuwg4gkzznoah6ljtwreek3fs6srfy4tm7w4",
+          "tables": "bafkreifjroxi4u3wpmojwrd4jfhavqh25v7crd73lqduxpmm2h7qlcyzm4",
+          "published_at": "2026-12-23T02:03:16.000Z"
         },
         "sales_history": {
           "cid": "baguqeeraupvrogllpqfrhejh42kvvivep74qv4eyju4gbcs2s7ka2ldmxwcq",
@@ -690,16 +696,16 @@
           "published_at": "2026-12-23T00:52:31.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeran56jiqpggbtgdwdkowvi53wa6q7splwr7kqbp2bkobu4xly4jirq",
+          "cid": "baguqeeracgpv77kunosz7u54fdp56ntxmi3w6maidhhebohmmamh55la6luq",
           "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
-          "tables": "bafkreif6uce4zxq7izf3dnarvbo6jqq5wknzydiax3x3akrnfts3qqx43m",
-          "published_at": "2026-12-23T00:52:40.000Z"
+          "tables": "bafkreibyth6y3jqzjv76ncj4ynw7m33po7siur664bkyuocx7qenfburbi",
+          "published_at": "2026-12-23T01:59:34.000Z"
         },
         "tax": {
-          "cid": "baguqeerafiiyfh46wj3ljrovbz4avzkca4ztw76hbehwmhl5ylfuysbjmhnq",
+          "cid": "baguqeera3e3psvfwfxz6onjptkp45nbpmqxwr3i3osbpwawgexzoey32ixka",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreigmudc7cdx777axanffrs6hx4b2vcgsgcj552p5blakczibz5evym",
-          "published_at": "2026-12-23T00:52:45.000Z"
+          "tables": "bafkreiddxekzzmsyct2wkeh6whx7rkavisjyunxgr76rvm5ls3kyepm5iq",
+          "published_at": "2026-12-23T02:01:12.000Z"
         }
       }
     },
@@ -806,6 +812,12 @@
           "schema": "bafkreigtjbcyrotxgkwtkmndvb5sw34g5xfoc5cputwpxp52prv2dsppxi",
           "tables": "bafkreicxg5wr4vilbae6iw7kgod2w43htbiivs27r53zwdn4kisfpmbmiq",
           "published_at": "2026-12-19T00:02:36.000Z"
+        },
+        "property_improvement": {
+          "cid": "baguqeeraykokjrepyi3qbopmy2docw3x65jwhgowidjwmzmrhpn7vqbsztiq",
+          "schema": "bafkreieo6k3tgrvceuvrvhsuwg4gkzznoah6ljtwreek3fs6srfy4tm7w4",
+          "tables": "bafkreidmuubbs2rqu65mgtssm3xmtwzudfisk4gqn6fo5wjzbtmowgoujq",
+          "published_at": "2026-12-23T02:02:35.000Z"
         },
         "sales_history": {
           "cid": "baguqeeratdgl6fommlefayw64smqlpa2lkizi77ehgszak5wwsscb4hqitbq",
@@ -976,6 +988,12 @@
           "schema": "bafkreicyzywzwhmguojpi2otgrwsyi37le3u4lnavljbxu76cnrudxaxfu",
           "tables": "baguqeerakf7s2lq2b33rupiavbs5vnh4xycsrvfhvf53opuoo6elwrvvd4ta",
           "published_at": "2026-11-24T21:30:59.000Z"
+        },
+        "tax": {
+          "cid": "baguqeeraouhd7tiis3x5h5whieyr76uy3ez6m26fo4roixxzhuaivkrwvwma",
+          "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
+          "tables": "bafkreicdb27sypvu44hpky4vl77dxn7am64mv4jocghwlssfinnqebbvyy",
+          "published_at": "2026-12-23T02:02:45.000Z"
         }
       }
     },
