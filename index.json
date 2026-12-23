@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "56c6f6a67a7e9d6c66468933a394988f0afac3eb",
+  "generated_from": "70cda7294d7f59eb3503b620e7064912560fd4b3",
   "counties": [
     {
       "county": "maricopa",
@@ -690,10 +690,10 @@
           "published_at": "2026-12-23T05:48:50.000Z"
         },
         "property_improvement": {
-          "cid": "baguqeeraicbp6y6crw7ocink44uuhlum24wc3qafwlj2vmx3b22gwcuiitvq",
+          "cid": "baguqeeraj52dir2zbpl2lfv6n7wggnvdzstkwdveqmuct3ne6y5qfn7a5btq",
           "schema": "bafkreieo6k3tgrvceuvrvhsuwg4gkzznoah6ljtwreek3fs6srfy4tm7w4",
-          "tables": "bafkreiftd3h4mfewpuvfp7mfudzqdfbiqwjbneruxstxwpjvws3xzam64e",
-          "published_at": "2026-12-23T06:50:41.000Z"
+          "tables": "bafkreihi4hn5ag6frgdxojvlpmygjllu47ky2qdth44riuvpwlihvvs2om",
+          "published_at": "2026-12-23T08:32:22.000Z"
         },
         "sales_history": {
           "cid": "baguqeerafynol6z72su2nby2tcrubv77moujx2utpn4zppqpejmhvcwzlkxa",
