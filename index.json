@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "7c826baffe8e3835c29d3a671851044753dcdbcc",
+  "generated_from": "e9ae50eaf9dc6fdb9afafac5716403d82e715747",
   "counties": [
     {
       "county": "maricopa",
@@ -70,10 +70,10 @@
           "published_at": "2026-12-23T00:53:47.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeratci7govzwxkpcdhtuaej545644esqj7isribol6hqss36ircdoia",
+          "cid": "baguqeeraycdbho6b7foat5t45q4ovskuy2qjrhfsxdsraytxex7wk6ahxj5q",
           "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
-          "tables": "bafkreiamlzkqrjfjm2torgn7a6cjzwv3y6vi2o3guk6tzsctxxqr2dscbe",
-          "published_at": "2026-12-23T01:49:48.000Z"
+          "tables": "bafkreihju25n6yv5ut4rdovg24jhytni4ryfzpxsjxbfztl2azrb4utg5a",
+          "published_at": "2026-12-23T02:31:44.000Z"
         },
         "tax": {
           "cid": "baguqeerabvihe5sba7jyu2c4h5tkl47u6lo3tkso4ikka6m6nneyziij6qra",
@@ -101,10 +101,10 @@
           "published_at": "2026-12-23T00:53:27.000Z"
         },
         "sales_history": {
-          "cid": "baguqeerakngmdwvojifpnknqtqdjvd3zstupp3zrd7orz3phm2tw55jmqjja",
+          "cid": "baguqeeragrckviufwpaq55wg5xjb2q3fivdgfqeaa6fpvlrvtrpzg2wbbyeq",
           "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
-          "tables": "bafkreicenrwpnebhhy5ye7emvgtxjoza5xhqfzbryggafvn66brqubmfwq",
-          "published_at": "2026-12-23T00:28:17.000Z"
+          "tables": "bafkreiht7rnefexr6ocnsyz6cdz743mus6svt7jje2ewwklqcqsodbtzta",
+          "published_at": "2026-12-23T02:34:56.000Z"
         },
         "tax": {
           "cid": "baguqeerabrtl2x3ejutaton7sqqjjelgo5bpkfcxqtejtjnlf5vfirps7oqq",
@@ -574,10 +574,10 @@
           "published_at": "2026-12-23T02:18:39.000Z"
         },
         "tax": {
-          "cid": "baguqeerauwpk4jm5rspjdz733ubv6dszwr44732fxjmzweugwu3nz2e2dtka",
+          "cid": "baguqeerab6ftj4pyudm6ruknexa26dfuygt2ojew7cjgkyu3wam5y6r53pla",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreiefola7uw3ewcrpkkqvaz4pqn5otdhicabutc4lzh6cti5kfbvpqy",
-          "published_at": "2026-12-23T00:39:24.000Z"
+          "tables": "bafkreialu53xuif3xmtbrcgka7dbefccknhwdqkfra4jt3n6pnwhe6ajxe",
+          "published_at": "2026-12-23T02:32:20.000Z"
         }
       }
     },
@@ -820,10 +820,10 @@
           "published_at": "2026-12-23T02:02:35.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeratdgl6fommlefayw64smqlpa2lkizi77ehgszak5wwsscb4hqitbq",
+          "cid": "baguqeerajpnx7jd3egdkrr6rnvr6ohm3vek6g4lwro6qsg26zfdcrtlasabq",
           "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
-          "tables": "bafkreibfovn465k44kzesoj7hp2icaduf5pr2g26obxm3d6aj5ttokeq6m",
-          "published_at": "2026-12-23T01:45:44.000Z"
+          "tables": "bafkreibhcub455xgwzoowpymtrl6y2ilqvqu6ezmr7ic3wrnwce5fooh4m",
+          "published_at": "2026-12-23T02:31:36.000Z"
         },
         "tax": {
           "cid": "baguqeeraiz4wqvwc2evcoxl7oaym2bpib5yqeng72x7mdw4ucyznvbnrgdsq",
@@ -839,10 +839,10 @@
       "fips": "12105",
       "groups": {
         "county": {
-          "cid": "baguqeerazlg6n7pqm23fr6a5fdk2q4rsihsjpkxl2et4ekpwcyiqb3dcuhoa",
+          "cid": "baguqeerake2erjv2lgqsxi27joyrjp37lckse76t3mmb6jyxeadk7snj7pcq",
           "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
-          "tables": "bafkreibqnfng7tj5d64uylbalomulvnwwhu3evd6bfpoc7amblahnef7pe",
-          "published_at": "2026-12-23T01:52:22.000Z"
+          "tables": "bafkreifb6pv4d46dghc6di4lukxn6onub7ksetgga5cm7hs6tlmjw53jhi",
+          "published_at": "2026-12-23T02:31:39.000Z"
         },
         "mortgage": {
           "cid": "baguqeeraelqlcbo7nnroapdvj5ffxdqxzmtlp63mtkbo72r42jmjw5y4o7mq",
@@ -1172,6 +1172,19 @@
           "schema": "bafkreicyzywzwhmguojpi2otgrwsyi37le3u4lnavljbxu76cnrudxaxfu",
           "tables": "baguqeerafj7eyqmnyg5ve2th7ojf7bwaf3iktysuctar4y53hkhzn6e3re5q",
           "published_at": "2026-11-24T21:30:42.000Z"
+        }
+      }
+    },
+    {
+      "county": "gaston",
+      "state": "NC",
+      "fips": "37071",
+      "groups": {
+        "property_improvement": {
+          "cid": "baguqeeraxyf4zp6mp36mxu5remtg4slxggaozhsel2oe3lgj4ksodsebbd4a",
+          "schema": "bafkreieo6k3tgrvceuvrvhsuwg4gkzznoah6ljtwreek3fs6srfy4tm7w4",
+          "tables": "bafkreiauubrrlo4iaa34np4buz6eanp63gsh4pqdv66lmqrecqrvgxhw5e",
+          "published_at": "2026-12-23T02:35:51.000Z"
         }
       }
     },
