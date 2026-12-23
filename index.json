@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "1a5bdbe4ca5c57b6a0ec93cd3b056718e9b6d1b1",
+  "generated_from": "84d512fef976480f8e12dbf720ea5c4272b1de77",
   "counties": [
     {
       "county": "maricopa",
@@ -194,10 +194,10 @@
           "published_at": "2026-12-23T00:53:07.000Z"
         },
         "tax": {
-          "cid": "baguqeerah23mn6muxuqy45t2sigyefr2hebz3dxihy3mtm4q4fkzav5suatq",
+          "cid": "baguqeerav3lyrchiq6gok4pzcgcdyhfhhqctmhozeiixoftoqzv3kjeao3cq",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreibfn5e4et22ddlhtb5cx5pfxbqmlfokilmknf74fdq2owcdr2vzji",
-          "published_at": "2026-12-22T23:59:23.000Z"
+          "tables": "bafkreibbvxaoy3r5ci76dbde6tq2mgnhomsm5mmyrgp6z7ga4s3avpqamq",
+          "published_at": "2026-12-23T00:59:48.000Z"
         }
       }
     },
@@ -733,16 +733,16 @@
           "published_at": "2026-11-03T19:10:55.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeraked2cpjw3jjh53mywhkzg4ctyvacjv3tojcvm7ttqqkthu5p7sbq",
+          "cid": "baguqeeraoekonq7zr3vln7ju67qylhelrufclnqyyn5zgleyo3j2mrxsklqq",
           "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
-          "tables": "bafkreicwsaemiy2bgezyyrwwphjvuat4nrud6x632rm2astsx4xwfkgixy",
-          "published_at": "2026-12-22T23:56:14.000Z"
+          "tables": "bafkreibqykdpihtt4xgnko4faxcot37ifj3j2pynevo6todziyv6fgrlha",
+          "published_at": "2026-12-23T00:59:54.000Z"
         },
         "tax": {
-          "cid": "baguqeera4375xrsu5k3ghtwa67e7dc3mwlsrosboz5rprjxywagzw27kprwa",
+          "cid": "baguqeeragptps5zfchgasrpeukl4jtwg5tbezxw4uxekz2zj7xufzf2jqrma",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreigtxnlgkbxxnvb37h4lvzt2hemkxqjzltltdq5k4sf65qzqc5felm",
-          "published_at": "2026-12-22T23:52:51.000Z"
+          "tables": "bafkreif7lr5e6isd2lduwmxyfnb2gizusomhypzzdfze3aord2jvvxlef4",
+          "published_at": "2026-12-23T01:02:22.000Z"
         }
       }
     },
