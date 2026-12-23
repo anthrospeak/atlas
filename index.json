@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "generated_from": "774f09bd197b9ea0968d9bac8df51a12b149a06d",
+  "generated_from": "c1fd4ec1e94c081152e18cd4fc2582c90a2b384e",
   "counties": [
+    {
+      "county": "jefferson",
+      "state": "AL",
+      "fips": "01073",
+      "groups": {
+        "mortgage": {
+          "cid": "baguqeerano2m26c4njiuesa5ko5k62ws2uy6e3cakc5fdiyxkj2llnhwz65a",
+          "schema": "bafkreiagjree55dusd7z73cr6nznlrczlh3vefzeejamcsokwxinwozjui",
+          "tables": "bafkreiejy5q3pdqzc2pu6f5mxhhgxjnknmhd25i2oixazwvbk3u6r2kb74",
+          "published_at": "2026-12-23T23:40:33.000Z"
+        }
+      }
+    },
     {
       "county": "maricopa",
       "state": "AZ",
@@ -574,10 +587,10 @@
           "published_at": "2026-12-23T18:06:15.000Z"
         },
         "tax": {
-          "cid": "baguqeerab54i4cvl5z5ezisdjvesrossgnbomm5h4b3kjaljmwzqsrtbksua",
+          "cid": "baguqeeraacs5vfsb6tvvyv4t5jwovugdgecjurffuyoc463iubtwx7cfmola",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreibbjwv7kfa6sjxk7enhtisrrduxqaqktxlgcitmxbzloxf3t7vgfi",
-          "published_at": "2026-12-23T18:08:43.000Z"
+          "tables": "bafkreifvbasl3c4wm3pwumf2movwfryhxdjg3sert7qjjnrzeigptdlxbe",
+          "published_at": "2026-12-23T23:46:36.000Z"
         }
       }
     },
@@ -1361,6 +1374,12 @@
           "schema": "bafkreieo6k3tgrvceuvrvhsuwg4gkzznoah6ljtwreek3fs6srfy4tm7w4",
           "tables": "bafkreieusgjerplc32bxgcl4j3wpxl4tbq343bjpe3usqr2ixi5ta2jcgq",
           "published_at": "2026-12-23T23:18:13.000Z"
+        },
+        "sales_history": {
+          "cid": "baguqeerap6k27kfrguxwwbkf3gnc4pqa3hpgroydv3la5gxbmyf24mvql3mq",
+          "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
+          "tables": "bafkreiccaa2wmeazy5mu5wwirggobzgs7ppg5ugux3zvvzedoqujs2bo4m",
+          "published_at": "2026-12-23T23:40:28.000Z"
         }
       }
     },
