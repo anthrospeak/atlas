@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "03b9a563c0fc21de09923b27c9e95922b71772a4",
+  "generated_from": "4310a926b563e30310fcc2a41b149d9365395bf2",
   "counties": [
     {
       "county": "maricopa",
@@ -863,10 +863,10 @@
           "published_at": "2026-12-23T23:13:29.000Z"
         },
         "tax": {
-          "cid": "baguqeeraukiuffnzazhciau6dgyvbbe7kpbhw6ozigd2xinhqk2nmj7ekora",
+          "cid": "baguqeerairlm5encxturaozkzkwxkr5quh2da7gyjhz4zw2vo7dhszjqst4q",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreicfga2cicg6aoxtqh752fydu2o4di4xilxqkydmkbubjly4m7gmiu",
-          "published_at": "2026-12-23T22:17:47.000Z"
+          "tables": "bafkreifrbocijxnmb6abxttb6olnf7qnp4qniqtkbtbdgksfn3nfs22ioq",
+          "published_at": "2026-12-23T23:22:12.000Z"
         }
       }
     },
@@ -1348,6 +1348,19 @@
           "schema": "bafkreia2wflsvhxbz55aqzk6o6bz224376jpafrhajofjrhh5capx5neim",
           "tables": "bafkreic4szn2xyisyyfjsvr2xdfep4ijqtjndumcl7jhuq5us3l3ik4xgq",
           "published_at": "2026-12-21T19:52:40.000Z"
+        }
+      }
+    },
+    {
+      "county": "davidson",
+      "state": "TN",
+      "fips": "47037",
+      "groups": {
+        "property_improvement": {
+          "cid": "baguqeeramnj65skkmvhjdlzn7iw2gig5vrpvghptw6ltbpubzmkzrskok46a",
+          "schema": "bafkreieo6k3tgrvceuvrvhsuwg4gkzznoah6ljtwreek3fs6srfy4tm7w4",
+          "tables": "bafkreieusgjerplc32bxgcl4j3wpxl4tbq343bjpe3usqr2ixi5ta2jcgq",
+          "published_at": "2026-12-23T23:18:13.000Z"
         }
       }
     },
