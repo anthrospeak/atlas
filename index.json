@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "e7c42c9bc20156a2787cbc6fbc168fbb083d67d2",
+  "generated_from": "17b7c8e4c6a86ab54a947e2da9dcc30fa958e83f",
   "counties": [
     {
       "county": "maricopa",
@@ -95,10 +95,10 @@
           "published_at": "2026-12-23T02:41:44.000Z"
         },
         "property_improvement": {
-          "cid": "baguqeeracq4rrz6cpqw2ux4wo3qdise5zj4zrugvssbw3qupckqzmaihipqa",
+          "cid": "baguqeera7dimid4wnklxqzatvspnu7tqccsdkieonxyzyfg5xhc6qahxap5q",
           "schema": "bafkreieo6k3tgrvceuvrvhsuwg4gkzznoah6ljtwreek3fs6srfy4tm7w4",
-          "tables": "bafkreidtil3g7n2w5l3xkvuvchzfhm2wlybgcthzxyhwmt4qdifnieee5u",
-          "published_at": "2026-12-23T03:40:55.000Z"
+          "tables": "bafkreibvaxqotkd6tzvx745lfirnq4ruhbbninwx6y7o6ry2hmnih4iuva",
+          "published_at": "2026-12-23T11:36:29.000Z"
         },
         "sales_history": {
           "cid": "baguqeeraz3fz35gmlla2alocojjtxz6qt6553donurxiqhyoe2zmdkycf4ka",
@@ -200,10 +200,10 @@
           "published_at": "2026-12-23T11:25:05.000Z"
         },
         "tax": {
-          "cid": "baguqeeralgncvpzvguggoqhaqt7x3uonph2ozpozvtoosc3tmqxfjz2grdeq",
+          "cid": "baguqeeraiyjv5hrd3jubpiv76wj5x3wk5l5vzvkd7n7lafhh5awpm2t7bvpa",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreigz5nnm7pukhjvywjogvct2r57ansfjp22ogdvozd7jvin3vwjsdm",
-          "published_at": "2026-12-23T02:57:36.000Z"
+          "tables": "bafkreibnabh6kby5cgcisovmeyoepo53upzpzy6v2rtq42dbdd4pepd4im",
+          "published_at": "2026-12-23T11:35:24.000Z"
         }
       }
     },
@@ -219,10 +219,10 @@
           "published_at": "2026-12-23T04:13:33.000Z"
         },
         "property_improvement": {
-          "cid": "baguqeeraukmngddzp4cpxgfyyasefp7czbouvkyrhdww5gikmfjo5bpaykaa",
+          "cid": "baguqeera23e2rdi6nfsj26lj47xdibqn7rgtzmxw56lytgukrazuurowmo6q",
           "schema": "bafkreieo6k3tgrvceuvrvhsuwg4gkzznoah6ljtwreek3fs6srfy4tm7w4",
-          "tables": "bafkreianoe3nq2vd6ociiipzte4cdlvy5m3my4zdyhnsy67i3yccwdkq7m",
-          "published_at": "2026-12-23T03:40:11.000Z"
+          "tables": "bafkreifv5cjypomywegpxcuizrjl5jfxcwukjd7tdfq2tlptplooduw6vq",
+          "published_at": "2026-12-23T11:38:36.000Z"
         },
         "sales_history": {
           "cid": "baguqeerac4a63h5ohkngejsr62he7z47etaec2d3w3fk36epumoox7tbokqa",
