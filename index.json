@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "f61f846f2cb4a9ee83f645240e710f6846059425",
+  "generated_from": "31d578e0cdd11ec8f8e179ba0e3597c2a22b1b1d",
   "counties": [
     {
       "county": "maricopa",
@@ -169,10 +169,10 @@
           "published_at": "2026-12-23T04:02:12.000Z"
         },
         "tax": {
-          "cid": "baguqeera5g27d6rm74j4kkv32rtllqrzkzt7wvi7tveebcp4lin3skskzsya",
+          "cid": "baguqeerau7uw4b5j2x2xbnmtwjv3epxp5wgphuppmfl7vvlbnrnal42n5cga",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreievfuuccgd2x7slnsjnokmv6l3fzqhcx664f5ryecyf4vssf7pu4i",
-          "published_at": "2026-12-23T02:55:33.000Z"
+          "tables": "bafkreiddycun25q3gbqxdbudnbbgp7jnampukl2kmt5f573zzenhk2anbe",
+          "published_at": "2026-12-23T04:12:37.000Z"
         }
       }
     },
@@ -213,10 +213,10 @@
       "fips": "06073",
       "groups": {
         "county": {
-          "cid": "baguqeeragvntmhj7lilvmc5jhvclwjcelnbdl4fa35772xqtjegqklrcmzia",
+          "cid": "baguqeerajenjnecbp7nusz367huuleaky6zmzqyecdsh2gjydvecsqkxb3xa",
           "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
-          "tables": "bafkreifj2ubfvrkreroct6sfe3sxam3335ibwdtgj7pry244ofdgrtzeba",
-          "published_at": "2026-12-23T02:39:38.000Z"
+          "tables": "bafkreicrxytglacbpk2tqqy6tdksvhqbnbokusavgrslxaxs5bj56siac4",
+          "published_at": "2026-12-23T04:13:33.000Z"
         },
         "property_improvement": {
           "cid": "baguqeeraukmngddzp4cpxgfyyasefp7czbouvkyrhdww5gikmfjo5bpaykaa",
