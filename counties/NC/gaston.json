@@ -3,6 +3,11 @@
   "state": "NC",
   "fips": "37071",
   "groups": {
+    "county": {
+      "cid": "baguqeerayabvrxj355fdrngzs6jz37a5agikqv7k5naykunsnvo53wse55wq",
+      "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
+      "tables": "bafkreiff76zsocpyosqlcuiooudsdyhwc3f2gnw7jobn4gtirjtg43mwsq"
+    },
     "property_improvement": {
       "cid": "baguqeeraxyf4zp6mp36mxu5remtg4slxggaozhsel2oe3lgj4ksodsebbd4a",
       "schema": "bafkreieo6k3tgrvceuvrvhsuwg4gkzznoah6ljtwreek3fs6srfy4tm7w4",
