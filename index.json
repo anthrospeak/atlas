@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "e72670320d841b53c2fee3f514b1af2542953065",
+  "generated_from": "5cc212aeea13e4e554b3d7a4426d828fed160451",
   "counties": [
     {
       "county": "jefferson",
@@ -157,10 +157,10 @@
       "fips": "06065",
       "groups": {
         "county": {
-          "cid": "baguqeeraualan3ts6axxm2ve2bl4ka6d4swe74myz4h4ywte7l7myrna7e2a",
+          "cid": "baguqeera6grvvp6c7y2efm6lgx3leaqzj3f4iicsjp2zq73xbrb65j5jvafa",
           "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
-          "tables": "bafkreig4juw7ms36x7zjtcbhkdvglyllx5nkih33q3c4a46ao2gw3kassq",
-          "published_at": "2026-12-24T12:27:22.000Z"
+          "tables": "bafkreif4ukqvn5eg6dsbt7obm5nm76v7spjb2ack2nny3snfhb6ydwd3oy",
+          "published_at": "2026-12-24T13:44:03.000Z"
         },
         "property_improvement": {
           "cid": "baguqeera7jw5gwnn4i5isvbg6xqq3wnl2vzhbtyrwro7zk77g2v3qadkozjq",
@@ -876,10 +876,10 @@
       "fips": "12105",
       "groups": {
         "county": {
-          "cid": "baguqeeravejafepmllu5jjy2axa4jtggy6rjtckeevox5wrvi4vyrffpbe2a",
+          "cid": "baguqeeravlmnhaocbve3m363zbahg4xmcfrccw4vmxu7lwcv4m5bvvdqgeea",
           "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
-          "tables": "bafkreicrmblmvjtttm25ds5f4dwt7aljnfkcznib3v2eac6dnwennq2mzu",
-          "published_at": "2026-12-24T12:20:02.000Z"
+          "tables": "bafkreieo5p5zhujkqcd3dy776zabmte3c6ha7xwparrfkay33rf32322ti",
+          "published_at": "2026-12-24T13:43:10.000Z"
         },
         "mortgage": {
           "cid": "baguqeeraelqlcbo7nnroapdvj5ffxdqxzmtlp63mtkbo72r42jmjw5y4o7mq",
@@ -894,10 +894,10 @@
           "published_at": "2026-11-24T21:31:15.000Z"
         },
         "sales_history": {
-          "cid": "baguqeerautxrnhfubfd4qzwvj3wlmolo7vlukjkhqlj3ucgccrwgme6r4gjq",
+          "cid": "baguqeerab62zrvexrrzymp7w72agkkx7wkpka5o77lghf33qbtkvm2xk6ava",
           "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
-          "tables": "bafkreidp3p5pu74gnz5j2bqdxtdf7stde5oiwf7fvurltv2vzkp3hyotju",
-          "published_at": "2026-12-24T12:21:03.000Z"
+          "tables": "bafkreiczdkxi5227yl3ba3pssws63hls47gbn3zrlzbojnj52p7zrhv4hu",
+          "published_at": "2026-12-24T13:41:32.000Z"
         },
         "tax": {
           "cid": "baguqeeraf2blq4nkvghbm5t6zkexj7dcpvwdejyrese4gccxbyn3kdl3o3wq",
