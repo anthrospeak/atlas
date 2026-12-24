@@ -1,12 +1,18 @@
 {
   "version": 1,
-  "generated_from": "edabb2995ae35c5f0552df193379d92421a05499",
+  "generated_from": "6d2766625ded5e4fd22710ef78ae8c11c6baad56",
   "counties": [
     {
       "county": "jefferson",
       "state": "AL",
       "fips": "01073",
       "groups": {
+        "county": {
+          "cid": "baguqeerabv2bin2vgtjon4wuj27lcwes2n6jjrbiam6idc5ckilevstyef5q",
+          "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
+          "tables": "bafkreidfobekhi6vuizocl3irz24y6pjohieyqexcflyrgfyuu7gfa6veq",
+          "published_at": "2026-12-24T04:13:10.000Z"
+        },
         "mortgage": {
           "cid": "baguqeerano2m26c4njiuesa5ko5k62ws2uy6e3cakc5fdiyxkj2llnhwz65a",
           "schema": "bafkreiagjree55dusd7z73cr6nznlrczlh3vefzeejamcsokwxinwozjui",
@@ -188,10 +194,10 @@
           "published_at": "2026-12-24T03:24:31.000Z"
         },
         "tax": {
-          "cid": "baguqeeraegeynvsm5tmz665tob5unkkry74wi54fpfcsbyehwvd2asmlbmvq",
+          "cid": "baguqeerazi7ygecd4kxa7trh3knpyjbqwmms5scil37yyz2tshhhszcpwbia",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreibusd7ofmhl7sb6g63arorvefrprpyhsawjwdx4xjulykibbjnlt4",
-          "published_at": "2026-12-23T15:26:36.000Z"
+          "tables": "bafkreias6hxskwmwtt3fncvmiretbx24ig63ut2a4htqy7glvcalrmp5nq",
+          "published_at": "2026-12-24T04:09:31.000Z"
         }
       }
     },
@@ -201,10 +207,10 @@
       "fips": "06071",
       "groups": {
         "county": {
-          "cid": "baguqeeraxk3blpfqwd6e3ufyc3xkra7zzh7lk53zow2smiykwsle2q3vyciq",
+          "cid": "baguqeeraxbrhlkoskkc4norvtvxnyengee37asrt4kglaieoxp4qf2hvzrda",
           "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
-          "tables": "bafkreicmzy3se7pjj2spruf5zb7gmh3dyvtqc6chabrnrowi56k7zisanq",
-          "published_at": "2026-12-24T03:27:24.000Z"
+          "tables": "bafkreifogqkqiz73q6v6idltebysof5ot7bzlgz7ki5dbukj5jespbb37a",
+          "published_at": "2026-12-24T04:09:54.000Z"
         },
         "property_improvement": {
           "cid": "baguqeeramjagbhxvshfp2iefkqtfrnyqooq35f7rtiwvviwpbl7ivczuemma",
