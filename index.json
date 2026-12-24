@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "6748daf39e9f08e1bcb6e12fc486cbb045f39395",
+  "generated_from": "c6e1e7eec9e30939cda73ce47189e69790e9d628",
   "counties": [
     {
       "county": "jefferson",
@@ -157,10 +157,10 @@
       "fips": "06065",
       "groups": {
         "county": {
-          "cid": "baguqeerarsofglwgakuys63qh5z26jv3rm52uva35jc4slotzra3kpcmx3rq",
+          "cid": "baguqeeraeuykrknsvqpc7yg37pjxbczlktmfsdsktgkx6vw5duufhwxdnmca",
           "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
-          "tables": "bafkreihvycddo6dzdzwyxucaiknwvntqr7wruqktct5nbyoykayvizjoly",
-          "published_at": "2026-12-24T14:43:14.000Z"
+          "tables": "bafkreielldb7jwzhvyej5bhs4ynmpcknlgwblmy4lqvt3azjdflbijcige",
+          "published_at": "2026-12-24T16:39:50.000Z"
         },
         "property_improvement": {
           "cid": "baguqeera7jw5gwnn4i5isvbg6xqq3wnl2vzhbtyrwro7zk77g2v3qadkozjq",
@@ -175,10 +175,10 @@
           "published_at": "2026-12-24T15:22:48.000Z"
         },
         "tax": {
-          "cid": "baguqeeramtpklogesmo6yo4jajdjv35dqr4k6yyqh522deeqyigcf2avqnja",
+          "cid": "baguqeerakk6ivj4p53bdtgw2gv7jxnh2no5m3g5qifqd4zaocbqreu26gqoa",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreiaof3u3gymvj7ax4ssmk6amdzlqsz5nxk4umegjscvf7si63gnqxy",
-          "published_at": "2026-12-24T13:55:11.000Z"
+          "tables": "bafkreidqbt33dfpfye7tsgrf6yltamuxep2se5cotdcnt7udnhkigylqdi",
+          "published_at": "2026-12-24T16:39:19.000Z"
         }
       }
     },
