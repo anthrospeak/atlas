@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "b14bc30c4684ae71ccd804bd9e61ccb635cea1c0",
+  "generated_from": "227ad0242e8f8d836d8a56855ec7a368819aec3e",
   "counties": [
     {
       "county": "jefferson",
@@ -1369,6 +1369,12 @@
       "state": "TN",
       "fips": "47037",
       "groups": {
+        "county": {
+          "cid": "baguqeeracfgn663s7daegajd5flipqgjp5qfotdqfnbr5j476cwapx3qmu5q",
+          "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
+          "tables": "bafkreicraxmoz5elezauhwvunpzs5t56qlaoibkvzwtfjwcx7sgyfbwuji",
+          "published_at": "2026-12-24T00:01:55.000Z"
+        },
         "property_improvement": {
           "cid": "baguqeeramnj65skkmvhjdlzn7iw2gig5vrpvghptw6ltbpubzmkzrskok46a",
           "schema": "bafkreieo6k3tgrvceuvrvhsuwg4gkzznoah6ljtwreek3fs6srfy4tm7w4",
