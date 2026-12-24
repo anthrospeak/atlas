@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "0b253ecd4f004f142732f30b2f57affc8e95864f",
+  "generated_from": "33818436c8801e617c308517b852e843ae1dd3a7",
   "counties": [
     {
       "county": "jefferson",
@@ -107,10 +107,10 @@
           "published_at": "2026-12-24T09:07:27.000Z"
         },
         "tax": {
-          "cid": "baguqeeratxgawitpj3rcgh3mqxplhm6gzomcw52vhsfeoptxh6462sajbyqq",
+          "cid": "baguqeerax3genglylr6djxn5bdfcqcmqjfwryfud4lquaelyplh7umbuhkxa",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreie5ec3rvljiy22cu7m4caybn6jnwxgq3n55ss3eyohlswb3qj5yoq",
-          "published_at": "2026-12-24T09:18:46.000Z"
+          "tables": "bafkreihelp6mxmkdfcrtzyfpgmarqumikihbbaprgzg6beencgiewntyra",
+          "published_at": "2026-12-24T10:22:00.000Z"
         }
       }
     },
@@ -194,16 +194,16 @@
           "published_at": "2026-12-24T09:40:28.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeraxumgscmkpqwmfzmgn4kjk7h2j4yd267dok36wjfd5f2allwujwza",
+          "cid": "baguqeeraulqav357z45oulwjgqgnavjhhkpnk2ecpwhzfv6wibilaz4wimpa",
           "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
-          "tables": "bafkreihyzhjrdplwytwlx7oih52ybmc2js4i26hptbopxpaoqrsjbqcvbe",
-          "published_at": "2026-12-24T09:15:59.000Z"
+          "tables": "bafkreig57z6kkyub5zf426gwuvhyigq26rlxaimk5nle2r4d3ot372zza4",
+          "published_at": "2026-12-24T10:20:26.000Z"
         },
         "tax": {
-          "cid": "baguqeeral4kbcehk27zfs4yim54aq7togg44nbg25dpfax66fqdqndqyeyla",
+          "cid": "baguqeera4rpv6yyjlkrxd3lnofy5f7tkbduwzbsiqaegl5jjpl3ayyys76nq",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreih2iwntfwuhirls5xenpxnyqqafdcekcu2vgrdhnw5i2t5yebic6i",
-          "published_at": "2026-12-24T09:18:55.000Z"
+          "tables": "bafkreihhbjvoj6jerfuklzqj2ksapruegtfh4oczree7dq47kjamstgpuq",
+          "published_at": "2026-12-24T10:23:30.000Z"
         }
       }
     },
