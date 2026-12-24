@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "9dba24d81a31aabe548098d05df335362b178c17",
+  "generated_from": "f513bb5c5fc6c79ab711e485833f931f8b0a9554",
   "counties": [
     {
       "county": "jefferson",
@@ -776,10 +776,10 @@
           "published_at": "2026-12-23T16:41:48.000Z"
         },
         "tax": {
-          "cid": "baguqeera4rqto2mmj7b5kxew2zx7ztpqjhvvjwnkqpo3y7hkqo7p3stsewbq",
+          "cid": "baguqeerajsm4elen66otq5w4d2sckoolvbbytruwf5o6nfmnnc3kmg6sqqvq",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreidswfoo7w3igruwuoqk5e5hbijkl5fefwvark7jvrlzo234dhhpn4",
-          "published_at": "2026-12-24T06:41:17.000Z"
+          "tables": "bafkreiefwwwjrsil3cqhr3sbplpkdjfpjjheh2kntvoao4graqjkcspnca",
+          "published_at": "2026-12-24T10:52:25.000Z"
         }
       }
     },
@@ -851,10 +851,10 @@
           "published_at": "2026-12-23T13:08:52.000Z"
         },
         "sales_history": {
-          "cid": "baguqeera4qhkkgzs4t2j4r4xfxd4efg3vcodojacm3bm2uq2l6vlnopzov3q",
+          "cid": "baguqeeraq6fwjku5n6ial65ikx44afyhge74fdryblldmpzikp3coy3uknsq",
           "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
-          "tables": "bafkreigpnw3jaykl2r4qjskb2nhorunupvk2svzrxc3l2z5bvelltg2kwq",
-          "published_at": "2026-12-24T06:37:37.000Z"
+          "tables": "bafkreidlzeyvgiguso25v5x3dsvz3x3hdf45tcduqfgoilfd6ijwxruoei",
+          "published_at": "2026-12-24T10:52:18.000Z"
         },
         "tax": {
           "cid": "baguqeeral2cprcixba6nww3ai4jzf3z7d4jeqmytqbkiifrpcyg4sd5tnz5a",
