@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "03eecca1ce87ab09dd1362a6b5ffc2b73f71d5ff",
+  "generated_from": "7788115724b2819a4c65af482b9879a32a125610",
   "counties": [
     {
       "county": "jefferson",
@@ -1027,10 +1027,10 @@
           "published_at": "2026-11-24T21:30:59.000Z"
         },
         "sales_history": {
-          "cid": "baguqeeraf6b5fammxv7qb6xggwde7a3ekmxw2tmy56bw55zlaxhoiqlals3q",
+          "cid": "baguqeeranx5vxveswjcdbp3d452cdog524y2psfhvkwjxjdvpjqo4vpqjwxq",
           "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
-          "tables": "bafkreicz5j3f4shmc4svvrz7p25mjfaykyuwhk6wgccjzmwjicgqkhkq4a",
-          "published_at": "2026-12-24T14:35:48.000Z"
+          "tables": "bafkreifnxwzvutuyw5j7siigzefswuaoi4x6hjnxggcmupfb23ts3cpehm",
+          "published_at": "2026-12-24T15:12:59.000Z"
         },
         "tax": {
           "cid": "baguqeeraouhd7tiis3x5h5whieyr76uy3ez6m26fo4roixxzhuaivkrwvwma",
