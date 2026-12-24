@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "92f40ade7d62e8d1d5be43c3cfd78ab0d79ccb28",
+  "generated_from": "b41c5257843b6b5e6c427fa53f065d7c8fc081fb",
   "counties": [
     {
       "county": "jefferson",
@@ -231,10 +231,10 @@
           "published_at": "2026-12-23T02:03:16.000Z"
         },
         "sales_history": {
-          "cid": "baguqeerajjdrstwxq76rzepvswoxidymwgyn4wsu3enteszlffv6uzhtvbka",
+          "cid": "baguqeerahman2aipopmbsabvax5zsmqndvoqjji6dqm6qbt35f3zutbyjgia",
           "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
-          "tables": "bafkreiaqwfrxieq2hy3cbvuyw4cfpenhzuguicamaofnhys2qyyoyplcv4",
-          "published_at": "2026-12-24T14:01:06.000Z"
+          "tables": "bafkreicfyqf4t3zcaohxqwmcyuv34bfdckz3dpn3mwdz45lma37j4rgg34",
+          "published_at": "2026-12-24T14:26:43.000Z"
         },
         "tax": {
           "cid": "baguqeeraw2ksfpvfkxtwtsflto4fnisgalbn4mgtkdhe2kfyvo3k4prlv2fa",
@@ -262,10 +262,10 @@
           "published_at": "2026-12-23T17:09:04.000Z"
         },
         "sales_history": {
-          "cid": "baguqeerahod4xkn66ko45qly2muyx2it745ppevn4ygvbaoix5mykx2rlsfa",
+          "cid": "baguqeerafwgavaq5ulhv3drh2lmokbs7gdmb2jotob4ovba6k4accpzx7oma",
           "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
-          "tables": "bafkreibnxjlxjjruvzailsn7rh3tizn5ftjo2dzy5pggxj3y43as3jbgti",
-          "published_at": "2026-12-24T12:37:40.000Z"
+          "tables": "bafkreicx3x4ltba4btilgxs6vjuq6u2hegqp33bj7ypw77hzhuccdbxxvy",
+          "published_at": "2026-12-24T14:29:21.000Z"
         }
       }
     },
@@ -857,10 +857,10 @@
           "published_at": "2026-12-23T13:08:52.000Z"
         },
         "sales_history": {
-          "cid": "baguqeera54n474q2d7kaidvkc6othh2xhvucwavmn2i63hsch4zg3c7aoazq",
+          "cid": "baguqeerarbu43yrkxv2ohchtknlxex6yewx6evidnux6ovnt2h5cckbexczq",
           "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
-          "tables": "bafkreibs4vuvwyyo44h675z43ht5xdwms4vvwinbzbmqi44frps2nq5y3i",
-          "published_at": "2026-12-24T12:47:07.000Z"
+          "tables": "bafkreidkpdgu55cxgrb2e4d2pcaugtnawip6ctfgklmblpngtmlinyrpr4",
+          "published_at": "2026-12-24T14:25:19.000Z"
         },
         "tax": {
           "cid": "baguqeeranxctak2pqcv4guzudvojrngtcr2dbb5ygoc4y2h6laftt4pyuysa",
