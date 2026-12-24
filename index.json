@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "96ae3de4e9d0b90f0fc4d6a230fb3fcd9674295f",
+  "generated_from": "17974848675fab975e86ec4b7cdefebd3ebb6d63",
   "counties": [
     {
       "county": "jefferson",
@@ -288,10 +288,10 @@
       "fips": "08041",
       "groups": {
         "county": {
-          "cid": "baguqeerazwj2p7w3zyv3bnonqhm3ie3ztwtaty64bexwpe6wrotfsxtfmkuq",
+          "cid": "baguqeera4nv6gksb7t2yl4p3ntt5qn5mfpkld4xoo6plfxdflncibxmyn7jq",
           "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
-          "tables": "bafkreihiubk323uzcuuuzmhyvn7m3xgaqvlf3ckqytm74yf2vtpe3i2miy",
-          "published_at": "2026-12-24T14:38:44.000Z"
+          "tables": "bafkreifhl2nu7ogtpi5ziabj2kiofim5vvdh6iqe3ol2qrjsm7mzj3yfbm",
+          "published_at": "2026-12-24T15:26:57.000Z"
         },
         "property_improvement": {
           "cid": "baguqeerao2aqx4pdzlu3fxqk65raxieqpf3al2o3vqptbhtgec7pzyyxtfwq",
@@ -876,10 +876,10 @@
       "fips": "12105",
       "groups": {
         "county": {
-          "cid": "baguqeerawv3mydzalkqeqfghaw7eywt2ytu26gqtynmhomvcplrwhljtjqvq",
+          "cid": "baguqeerazixklhy6szilsb4sdfzdmkp5g6nwjtqji6ybrcttvfluc3tz5mha",
           "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
-          "tables": "bafkreife3ienqnx73jcqfugax5l34rc73jlna7sbkri6do4lorwfx5zbta",
-          "published_at": "2026-12-24T14:43:01.000Z"
+          "tables": "bafkreie4yj6m4ey4pd6sqnskvnfljmubz7mkbow72ps6ibonliw5nf5l2m",
+          "published_at": "2026-12-24T15:25:02.000Z"
         },
         "mortgage": {
           "cid": "baguqeeraelqlcbo7nnroapdvj5ffxdqxzmtlp63mtkbo72r42jmjw5y4o7mq",
@@ -900,10 +900,10 @@
           "published_at": "2026-12-24T14:48:45.000Z"
         },
         "tax": {
-          "cid": "baguqeeratheknfcsvc53owbiajaewsvmhsskvylbykkjmx5nrwy7vlg3bp2a",
+          "cid": "baguqeeraymjdku73hamznrri3e3qqgdrtuxt7pjf2373h7vhp2zyeo4rjb6q",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreifplxg5rcyivly5bggohlml5sdh3nblev34azwkqhggwqk6ux2xwy",
-          "published_at": "2026-12-24T14:14:40.000Z"
+          "tables": "bafkreibqqvzn5v3bmm343fkpqq73r3h6wr53epdg2hbqz7cta4f5ksl3wi",
+          "published_at": "2026-12-24T15:26:05.000Z"
         }
       }
     },
