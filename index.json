@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "70b5d588c8924aec7551262807d1ea88b5e924c8",
+  "generated_from": "639f35a1f80590f2f6416df6b54f954ec869cf84",
   "counties": [
     {
       "county": "jefferson",
@@ -721,10 +721,10 @@
       "fips": "12095",
       "groups": {
         "county": {
-          "cid": "baguqeerarjges5p6a5mlpq5uazfqsit6ab2eliw7jfryxxhlj5wccysj23hq",
+          "cid": "baguqeeraozlwx54k34zarf4fmi3abre5p4ygjq7cjndfhlpma6mekunpq6ja",
           "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
-          "tables": "bafkreih2w3l2cyirffqiykzkehrsz5osyiy3e4aexmm5l6o5nieniju6va",
-          "published_at": "2026-12-24T18:43:43.000Z"
+          "tables": "bafkreidmywglvroaqlpvcotsg6ld3rgi7ttmd5gavzcgnz2onanvhqgtoq",
+          "published_at": "2026-12-25T09:19:00.000Z"
         },
         "property_improvement": {
           "cid": "baguqeeracceufqbk74v62bblukqppgofmz5r6s66sz5bxp6dd3bfukoum2mq",
@@ -863,16 +863,16 @@
           "published_at": "2026-12-23T13:08:52.000Z"
         },
         "sales_history": {
-          "cid": "baguqeera2rp72ikioe7sckflkik6mlt52okidndv4efmy3iyedlcdgxqf4xa",
+          "cid": "baguqeeranxvw4yhxnild6eavkgdikx3jqlqwpscube3jkeyxh3crnaw4jfcq",
           "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
-          "tables": "bafkreice4hxm4uy2xacch4xm5dhcl2mfdoiq5c4occ4usp5dz7o6wxkud4",
-          "published_at": "2026-12-25T02:08:26.000Z"
+          "tables": "bafkreif7fspwdkydikrx32c2vvoqswg6d5uu52q6hrhn6flm5y2qncblc4",
+          "published_at": "2026-12-25T09:14:08.000Z"
         },
         "tax": {
-          "cid": "baguqeeraaenbony26vvlfnx5vr6ih4hdfytb7viou6plitnnk7igtlouq5sa",
+          "cid": "baguqeerat7hktqpk3a57kjeabbl7k3arwg67q2rvnwhc5lkpauj6iz2cztzq",
           "schema": "bafkreiakkdgwixyilenqtesw6ggrgvbhe5vflyjp6nsyzknfcdhhhgsx5e",
-          "tables": "bafkreidzjwn5mttxmno4hsic6isarl5h4tgyooa3pgdrqzwtmcqkxebgty",
-          "published_at": "2026-12-25T01:26:33.000Z"
+          "tables": "bafkreidkkdxcb4e6g3veaxkfjwy6lgtljeyckwr4fgbgwcj5j4oxz5b7bi",
+          "published_at": "2026-12-25T09:16:20.000Z"
         }
       }
     },
