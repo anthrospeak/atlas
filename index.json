@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "72d601a02dc39b24c27aab7a80f87b2fbdc57fb0",
+  "generated_from": "bf1f281cf407c5bd4e1b533bf1a24f40f1910c7d",
   "counties": [
     {
       "county": "jefferson",
@@ -888,10 +888,10 @@
           "published_at": "2026-12-25T09:10:00.000Z"
         },
         "mortgage": {
-          "cid": "baguqeeraelqlcbo7nnroapdvj5ffxdqxzmtlp63mtkbo72r42jmjw5y4o7mq",
-          "schema": "bafkreigtjbcyrotxgkwtkmndvb5sw34g5xfoc5cputwpxp52prv2dsppxi",
-          "tables": "bafkreigfidvbxmmsupwfkpixiu7esc7wbo37osylsp44srgb6wjvyxu3c4",
-          "published_at": "2026-12-18T22:01:53.000Z"
+          "cid": "baguqeeraxljhfzgz4icou4s5plucvjxe22x5xadhgmgmqqddlrnx5wrhhwka",
+          "schema": "bafkreiagjree55dusd7z73cr6nznlrczlh3vefzeejamcsokwxinwozjui",
+          "tables": "bafkreieofbwqgpsrjuydybtt55no2pifv6dskxs6mstb7zppuztm6f7zke",
+          "published_at": "2026-12-25T14:09:01.000Z"
         },
         "property_improvement": {
           "cid": "baguqeeramjpmgpzfuqutmmifhjzmc5p4chhjosjmsuesf454f4hwekol24oa",
