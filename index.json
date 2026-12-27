@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "d4a912e9fa00f815e735a152a9f5d6a69c62fdbd",
+  "generated_from": "1f8646af7f8c9618cc52c445406f1e02893728ac",
   "counties": [
     {
       "county": "jefferson",
@@ -8,10 +8,10 @@
       "fips": "01073",
       "groups": {
         "county": {
-          "cid": "baguqeera3dmep4wvyaih642jd6uvijwifabseuzsa2ecwnppuxqomfag6d3q",
+          "cid": "baguqeeraax7rinjvftmtx4o7bmrzgw73zr25mmmxqghggqrrgmjlofo2t6mq",
           "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
-          "tables": "bafkreie7adzwz2ovfho6ghd3p7m3qjisj2aeifk6hejebelhnqt7d4glxy",
-          "published_at": "2026-12-27T11:24:13.000Z"
+          "tables": "bafkreieqwitd3yhklk753maanc33qjj5pxdvp2csh7pgmlfhwvnhy7dzpi",
+          "published_at": "2026-12-27T13:29:20.000Z"
         },
         "mortgage": {
           "cid": "baguqeerauqvwyafmyy4zyn7aqub6665gpbxgaicdh662w7zg3qhjdrwwk2zq",
@@ -26,10 +26,10 @@
           "published_at": "2026-12-24T09:51:45.000Z"
         },
         "sales_history": {
-          "cid": "baguqeera4ugjithris6nb5ooy5frurldn2dbwwzuhrd3zz3fn5fcfwt36lia",
+          "cid": "baguqeerae4a72w5bryae2eivlswigbts7pbtqf3c52vy2jsbxnw56hstukcq",
           "schema": "bafkreieji2bghifbusmy6vtyhkgjusbnayk32trx2zmvi547qn3pdsqcye",
-          "tables": "bafkreiardhech357o3uzb4hdtkjmiw6rnju7up6lt3vij6uhdv4tt2c75q",
-          "published_at": "2026-12-27T10:49:51.000Z"
+          "tables": "bafkreiclgz3m3yoq2chb3serzedp2i6rakamxcspvmqfhlxvnmok32x5rq",
+          "published_at": "2026-12-27T13:11:50.000Z"
         },
         "tax": {
           "cid": "baguqeerajwmc7thbjcrsdpcafu25lans3troy72kgbkkgbkyjx46w34ckk7a",
