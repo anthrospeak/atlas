@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_from": "1e3a876d7b2cf06b04aa9ba1e90d30b72654f402",
+  "generated_from": "2ac3b9b7ba4ab90e2b76dcae6bb3bf519dd787e4",
   "counties": [
     {
       "county": "jefferson",
@@ -8,10 +8,10 @@
       "fips": "01073",
       "groups": {
         "county": {
-          "cid": "baguqeerar5bwl22s3fpbno4jofggg4m5dkoeqiixzzltdjy2yyl6pycad4eq",
+          "cid": "baguqeerapobtlfrbsn6txfhcgh2bw7nm3wwqi36pif5u3ifpkdvcd4bqsdoa",
           "schema": "bafkreihzb2qgqpkhmspfjwb23bp4ggaeg2p4n6ppdqxwazfou2wuvdjroa",
-          "tables": "bafkreifkd3xi7qake7dc5rklc53jmnkkw7y4ta4fmoe64f5ou4xgx46dqa",
-          "published_at": "2026-12-28T03:23:28.000Z"
+          "tables": "bafkreiaxwy52zsyi3tt2aixuwig3edofotqtf7i4zfjc5bjrfy3zc7du2q",
+          "published_at": "2026-12-28T05:12:30.000Z"
         },
         "mortgage": {
           "cid": "baguqeerauqvwyafmyy4zyn7aqub6665gpbxgaicdh662w7zg3qhjdrwwk2zq",
